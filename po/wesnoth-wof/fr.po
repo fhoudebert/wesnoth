@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Winds_of_Fate-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2023-11-05 12:35+0100\n"
+"PO-Revision-Date: 2026-12-04 15:48+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -12,7 +12,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.4.2\n"
 
 # Mise en fuzzy pour informer l'utilisateur de la traduction partielle.
 # Supprimer le fuzzy (sans changement) quand la traduction est complète.
@@ -31,7 +31,6 @@ msgstr "VdD"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:19
-#, fuzzy
 msgid ""
 "As the once plentiful hunting grounds of Morogor slip below the waves, war "
 "looms between drakes driven rogue by hunger and those still honorable. Yet "
@@ -40,11 +39,11 @@ msgid ""
 "journey towards salvation."
 msgstr ""
 "À mesure que les terres de chasse autrefois florissantes de Morogor "
-"s’enfoncent sous les eaux, la guerre se profile entre des dracans poussés au "
-"pillage par la faim et ceux qui préfèrent demeurer fidèles à l’honneur. "
-"Pourtant, les vents du destin semblent tourner : inspirée par des légendes "
-"d'immense terres lointaines, une bande de jeunes chasseurs se prépare à "
-"guider les leurs dans un périple vers le salut."
+"s’enfoncent sous les eaux, la guerre menace d'éclater entre des dracans "
+"poussés à la dérive par la faim et ceux qui préfèrent demeurer fidèles à "
+"leur honneur. Pourtant, les vents du destin semblent tourner : inspirée par "
+"des légendes d'immenses terres lointaines, une bande de jeunes chasseurs se "
+"prépare à guider les leurs dans un périple vers le salut."
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:21
@@ -68,7 +67,6 @@ msgstr "Aspirant"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:24
-#, fuzzy
 msgid "Easy"
 msgstr "Facile"
 
@@ -89,7 +87,6 @@ msgstr "Dominant"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:26
-#, fuzzy
 msgid "Hard"
 msgstr "Difficile"
 
@@ -142,7 +139,6 @@ msgstr "La chasse"
 #. In this campaign, the drake narrator and other drake characters speak with the Morogor dialect, which has some unique syntax and terms.
 #. The file data/campaigns/Winds_of_Fate/story/Morogor_Dialect.txt has details about how these drakes speak in English, as well as a glossary for the campaign.
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:20
-#, fuzzy
 msgid "From the skies above, the glider caste felt the Winds."
 msgstr ""
 "Tout en haut des cieux, la caste des planeurs tempête sentit venir les Vents "
@@ -150,7 +146,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:23
-#, fuzzy
 msgid ""
 "They saw the diminishment of our nourishing lands as the isles of Morogor "
 "slipped into the sea. They heard the cries of starving hatchlings before the "
@@ -158,11 +153,11 @@ msgid ""
 msgstr ""
 "Ils virent nos terres nourricières s’amenuiser tandis que les îles de "
 "Morogor s'enfonçaient dans la mer. Ils entendirent les cris des jeunes "
-"dragons affamés devant le silence éternel du déclin."
+"draconneaux affamés, avant que le dépérissement ne les plonge dans un "
+"silence éternel."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:26
-#, fuzzy
 msgid ""
 "Newer flights scraped out a meager existence on islets of rock their "
 "ancestors would have scorned. With envious eyes these flights gazed upon the "
@@ -175,7 +170,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:29
-#, fuzzy
 msgid ""
 "One by one, the most desperate flights turned rogue. They broke the long "
 "peace among drakes by invading the domains of their neighbors. One by one, "
@@ -185,10 +179,10 @@ msgid ""
 msgstr ""
 "Un à un, les vols les plus désespérés se tournèrent vers la rébellion. Ils "
 "rompirent la longue paix entre les dracans en envahissant les domaines de "
-"leurs voisins. Un à un, les traîtres furent détruits par les vols "
-"honorables, en accord avec les voies. Pourtant, toujours plus s'en "
+"leurs voisins. Un à un, les renégats furent détruits par les vols "
+"honorables, en accord avec les mœurs. Pourtant, de plus en plus s'en "
 "détournaient ; deux par deux, puis quatre par quatre. Bientôt, il y aurait "
-"plus de vols prêts à trahir les voies de Morogor que d’autres pour les "
+"plus de vols prêts à trahir les coutumes de Morogor que d’autres pour les "
 "défendre."
 
 #. [part]
@@ -216,16 +210,15 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:36
-#, fuzzy
 msgid ""
 "For their Spoken Memories told what other castes had forgotten. There are "
 "lands beyond Morogor, across the Great Ocean. From there drakes came long "
 "ago. To this wider world we needed return."
 msgstr ""
 "Car la tradition orale racontait ce que les autres castes avaient oublié. Il "
-"existait des terres au-delà de Morogor, à travers le Grand Océan. C'est de "
-"là que les dracans venaient. C‘est à ce monde plus vaste que nous devions "
-"retourner."
+"existe des terres au-delà de Morogor, à travers le Grand Océan. C'est de là "
+"que les dracans étaient venus, jadis. C'est vers ce monde plus vaste qu'il "
+"nous fallait retourner."
 
 #. [side]
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:47
@@ -324,11 +317,6 @@ msgstr "$kill_total proies récoltées sur 20"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:153
-#, fuzzy
-#| msgid ""
-#| "Behold, the Isle of Gaall.\n"
-#| "The most perilous hunting ground in the Domain of Vladnir.\n"
-#| "Many a hunter has become its prey."
 msgid ""
 "Behold, the Isle of Gaall.\n"
 "The most perilous hunting ground in the Domain of Vladnir.\n"
@@ -337,19 +325,21 @@ msgid ""
 "to this place.\n"
 "Only to become its prey."
 msgstr ""
-"Regardez : l’île de Gaall.\n"
-"Le terrain de chasse le plus périlleux du domaine de Vladnir.\n"
-"De nombreux chasseurs en sont devenus la proie."
+"Regardez : voilà l’île de Gaall.\n"
+"C'est le terrain de chasse le plus périlleux du domaine de Vladnir.\n"
+"\n"
+"Poussés par les cris affamés de leurs petits, nombreux sont les chasseurs "
+"qui se sont aventurés jusqu'en ces lieux.\n"
+"Pour finir, eux-mêmes, comme des proies."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:161
-#, fuzzy
 msgid ""
 "Our trial for aspirancy has come at last.\n"
 "The hunt that awaits us below will prove a worthy test."
 msgstr ""
-"L'heure de juger notre valeur d'aspirant est enfin arrivée.\n"
-"La chasse qui nous attend ici-bas sera un examen sans recours."
+"L'heure de juger notre valeur comme aspirant est enfin arrivée.\n"
+"La chasse qui nous attend en contrebas sera un examen sans recours."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:166
@@ -376,7 +366,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:178
-#, fuzzy
 msgid ""
 "We need no further hunters to prevail here.\n"
 "No less of a challenge readies us for aspirancy.\n"
@@ -384,11 +373,11 @@ msgid ""
 "\n"
 "Call the Hunt."
 msgstr ""
-"Nous n’avons besoin d’aucun chasseur supplémentaire pour l'emporter ici.\n"
-"Et seule une telle épreuve pourra nous préparer à devenir aspirant.\n"
-"Ou à la réascension prophétisée par votre caste.\n"
+"Nul besoin d'autres chasseurs pour l'emporter ici.\n"
+"Nul autre défi ne saurait mieux nous préparer à devenir aspirants.\n"
+"Pas même la réascension, annoncée depuis si longtemps par ta caste.\n"
 "\n"
-"Que la Chasse commence."
+"Que la Chasse commence!"
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:186
@@ -489,13 +478,12 @@ msgstr "C'était mal avisé de tenter cette épreuve avec deux alliés seulement
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:282
-#, fuzzy
 msgid ""
 "Yet so have I already succeeded, <i>little glider</i>.\n"
 "All my prey-tokens are gathered; my hunt is ended."
 msgstr ""
-"Et pourtant je l'ai déjà remportée, <i>petite tempête</i>.\n"
-"Tous les trophées de ma chasse sont rassemblés, elle est terminée."
+"Et pourtant, j’ai déjà réussi, <i>petite planeuse tempête</i>.\n"
+"Tous mes trophées de chasse sont réunis ; ma traque est terminée."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:289
@@ -644,14 +632,12 @@ msgstr ""
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:425
-#, fuzzy
 msgid ""
 "Your Windpath was well chosen.\n"
 "I was wrong to doubt your fearless heart, to which I owe my life."
 msgstr ""
-"Tu as très justement choisi ta voie dans le vent.\n"
-"J'avais tort de douter ton cœur valeureux, car c'est à lui que je dois la "
-"vie. "
+"Tu as bien choisi ta Voie dans le Vent.\n"
+"J'ai eu tort de douter de ton cœur intrépide, car je lui dois la vie."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/01_The_Hunt.cfg:432
@@ -781,7 +767,6 @@ msgstr "Aspirant Karron, formulez votre plan d'attaque."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:47
-#, fuzzy
 msgid ""
 "Full encirclement from offshore.\n"
 "No escape will be permitted.\n"
@@ -791,13 +776,13 @@ msgid ""
 "Wherever their defenses thin to feed a counter attack against me, the circle "
 "will fall upon."
 msgstr ""
-"Encerclement total depuis la côte.\n"
+"Encerclement total depuis le large.\n"
 "Nulle échappatoire ne leur sera tolérée.\n"
-"Depuis le cercle, je repérerai leur ligne de défense la plus étirée.\n"
+"Depuis ce cercle, je repérerai leur ligne de défense la plus étirée.\n"
 "Puis je la percerai pour atteindre la tour de guet la plus proche.\n"
 "De là, je rassemblerai des forces pour purger l'île.\n"
-"Partout où leurs défenses s'affaibliront trop contre-attaquer, le cercle se "
-"refermera sur eux."
+"Partout où leurs défenses s'affaibliront trop pour contre-attaquer, le "
+"cercle se refermera sur eux."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:57
@@ -812,7 +797,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:64
-#, fuzzy
 msgid ""
 "Cornered prey defends its back.\n"
 "Encircling is folly.\n"
@@ -824,27 +808,26 @@ msgid ""
 "On second dawn, second wing strikes opposite from northwest.\n"
 "Where they will find our prey’s back turned to them."
 msgstr ""
-"La proie acculée défend son revers.\n"
+"Une proie acculée défend ses arrières.\n"
 "L’encercler serait folie.\n"
 "Laissons-la croire qu’elle peut nous contrer.\n"
 "\n"
 "Deux escadrons égaux de dracans.\n"
-"Le premier frappe la tour de guet du sud-est à l'aube.\n"
+"Le premier frappera la tour de guet du sud-est à la première aube.\n"
 "Les créatures s’y rassembleront pour fondre sur elle, n’y voyant qu’une demi-"
 "force.\n"
-"À l'aube suivante, le second escadron frappe à l’opposé, depuis le nord-"
+"À l'aube suivante, le second escadron frappera à l’opposé, depuis le nord-"
 "ouest.\n"
-"Elles y trouveront notre proie tournée contre l’autre front."
+"Il atteindra notre proie dans le dos."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:77
-#, fuzzy
 msgid ""
 "Your first wing would not last the day, Gorlack.\n"
 "It is you who speaks folly!"
 msgstr ""
-"Ta première escadre ne survivrait pas la journée.\n"
-"Ton plan, Gorlack, c'est une folie!"
+"Ta première escadrille ne passera pas la journée.\n"
+"Ton plan, Gorlack, c'est de la folie!"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:83
@@ -1029,13 +1012,11 @@ msgstr ""
 #. [message]: speaker=Grag
 #. By ‘wyrms’ he is referring to the drakes in a belittling way.
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:327
-#, fuzzy
 msgid "These vomiting wyrms again!? I HATE THEM!!!"
-msgstr "Encore, ces vouivre à vomir !? JE LES HAIS !!!"
+msgstr "Encore, ces vouivre à gerber !? JE LES HAIS !!!"
 
 #. [message]: speaker=Viragar
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:337
-#, fuzzy
 msgid ""
 "Rally! Rally! Get to your posts, you scum! Wyrms are raining down on us!\n"
 "\n"
@@ -1044,11 +1025,10 @@ msgstr ""
 "Rassemblement ! Rassemblement ! À vos postes, bande de racailles ! Des "
 "vouivres nous tombent dessus !\n"
 "\n"
-"Retirez nos bateaux et gardez les à distance de ces cracheurs de feu !"
+"Ramenez nos bateaux et gardez les à distance de ces cracheurs de feu !"
 
 #. [message]: speaker=Viragar
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:357
-#, fuzzy
 msgid ""
 "I told you to keep my boats away from those wyrms, you useless SCUM!\n"
 "\n"
@@ -1057,8 +1037,8 @@ msgstr ""
 "Je vous avais dit de tenir mes bateaux à l'écart de ces vouivres, bande de "
 "bons à rien !\n"
 "\n"
-"Les vouivres crachent du feu… les bateaux sont en bois… le feu, c'est "
-"MAUVAIS pour le bois."
+"Ces vouivres crachent du feu… les bateaux sont en bois… le feu, c'est PAS "
+"BON pour le bois."
 
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:371
@@ -1076,14 +1056,14 @@ msgstr ""
 
 #. [message]: speaker=Viragar
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:378
-#, fuzzy
 msgid ""
 "They are committed now, SO just ATTACK!\n"
 "\n"
 "Harry them with everything you got, dung maggot!"
 msgstr ""
 "Ils sont engagés à présent, ALORS ATTAQUE !\n"
-"Vous les Harcelez avec tout ce que vous pouvez, vermine !"
+"\n"
+"Harcèle-les de toutes tes forces, vermine de merde !"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:395
@@ -1119,21 +1099,19 @@ msgstr ""
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:425
-#, fuzzy
 msgid ""
 "This firescale is far too cumbersome for armor making...\n"
 "\n"
 "Clasher glyphs are engraved into it; this firescale must bear Secrets of "
 "their caste."
 msgstr ""
-"Cette écaille de feu est bien trop pesante pour la fabrication d'armures…\n"
+"Cette écaille de feu est bien trop pesante pour la fabrication d'armures\n"
 "\n"
 "Des glyphes de Cogneur y sont gravés ; cette écaille de feu doit receler les "
 "secrets de leur caste."
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:439
-#, fuzzy
 msgid ""
 "It is forbidden for me to speak the Secrets engraved into this firescale.\n"
 "\n"
@@ -1141,7 +1119,7 @@ msgid ""
 msgstr ""
 "Il m’est interdit de révéler les Secrets gravés dans cette écaille de feu.\n"
 "\n"
-"Par les Voies de Morogor, nous, cogneur, devons garder nos Secrets."
+"Par les coutumes de Morogor, nous, cogneur, devons garder nos Secrets."
 
 #. [message]: speaker=narrator
 #. Here ‘steeped’ means engrossed.
@@ -1238,7 +1216,6 @@ msgstr "Là, c'est Karron ! Elle amène des renforts."
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:517
-#, fuzzy
 msgid ""
 "I see Gorlack still lasts...\n"
 "\n"
@@ -1247,8 +1224,8 @@ msgid ""
 msgstr ""
 "Je vois que Gorlack tient toujours…\n"
 "\n"
-"Escadron, fondez sur les intrus.\n"
-"Ne laissez aucun survivant!"
+"Escadrille, fondons sur ces intrus.\n"
+"Pas de survivants !"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:524
@@ -1381,7 +1358,6 @@ msgstr "Là ! Une escadre inconnue s'approche au nord-ouest!"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:746
-#, fuzzy
 msgid "Announce yourselves!"
 msgstr "Faites vous connaître!"
 
@@ -1392,15 +1368,15 @@ msgstr "Je suis le second intendant Koli du vol Omakron."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:756
-#, fuzzy
 msgid ""
 "The troubled Domain of Omakon is six dozen leagues away.\n"
 "\n"
 "They are strangely far out..."
 msgstr ""
-"Le domaine troublé d'Omakron est à six douzaines de lieues d'ici.\n"
+"Le domaine d'Omakron, en proie aux troubles, se trouve à six douzaines de "
+"lieues d'ici.\n"
 "\n"
-"Ils sont étrangement éloignés..."
+"Ils sont étonnamment loin de chez eux..."
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:764
@@ -1409,7 +1385,6 @@ msgstr "Ce sont des renégats."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:770
-#, fuzzy
 msgid "State your purpose here!"
 msgstr "Exposez le motif de votre présence !"
 
@@ -1421,15 +1396,15 @@ msgstr "Mon dominant m'a envoyé établir le statut de cette île."
 # Voir https://en.wikipedia.org/wiki/Coccidae
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:780
-#, fuzzy
 msgid ""
 "So your dominant has you probing for soft scales...\n"
 "\n"
 "Probe just a little closer, rogue!"
 msgstr ""
-"Ton dominant t'envoie à la chasse aux cochenilles...\n"
+"Ainsi, ton dominant t'envoie tâter le terrain pour déceler des points "
+"faibles...\n"
 "\n"
-"Viens donc chasser un peu plus près, renégat !"
+"Viens donc tâter le terrain de plus près, renégat !"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:788
@@ -1500,20 +1475,18 @@ msgstr "Banquet de la victoire"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:14
-#, fuzzy
 msgid ""
 "Fresh prey carcasses were justly divided among hunters in accord with the "
 "Ways of Morogor. An ample victory feast was had..."
 msgstr ""
 "Les carcasses des proies fraîches furent équitablement partagées entre les "
-"chasseurs, conformément aux coutumes de Morogor. Un copieux festin de "
-"victoire fut organisé…"
+"chasseurs, conformément aux mœurs de Morogor. Un copieux festin de victoire "
+"fut organisé…"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:19
-#, fuzzy
 msgid "Savory..."
-msgstr "savoureux"
+msgstr "Savoureux"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:24
@@ -1522,13 +1495,11 @@ msgstr "Succulent..."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:29
-#, fuzzy
 msgid "...these creatures are a delicacy without match."
 msgstr "…ces créatures sont un mets d’une délicatesse sans égal."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:34
-#, fuzzy
 msgid ""
 "Gorlack, I bear rich tidings.\n"
 "The captive’s mind revealed its every secret."
@@ -1609,7 +1580,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:72
-#, fuzzy
 msgid ""
 "Perilous that way is.\n"
 "A wide stretch of sea unexceptional flyers might cross with fortune from the "
@@ -1619,11 +1589,12 @@ msgid ""
 "unnoticed with perilous ease."
 msgstr ""
 "Périlleux est ce chemin.\n"
-"Une large étendue de mer que de volatiles ordinaires pourraient traverser "
-"portés par la fortune des vents du destin.\n"
+"Une large étendue de mer que de volatiles ordinaires pourraient traverser, "
+"pour peu que les vents leur soient favorables.\n"
 "\n"
-"Puis, un chapelet de hauts-fonds pour s’y reposer, qu'ils pourraient "
-"franchir sans être remarqués, avec une facilité non sans périls."
+"Puis, un chapelet de hauts-fonds pour reprendre leur souffle, qu'ils "
+"pourraient franchir sans être remarqués, avec une facilité dangereusement "
+"déconcertante."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:80
@@ -1632,7 +1603,6 @@ msgstr "Continue."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:85
-#, fuzzy
 msgid ""
 "Further east, another stretch of sea, nearly as wide.\n"
 "\n"
@@ -1646,17 +1616,14 @@ msgstr ""
 "Plus à l'est, une autre étendue de mer, presque aussi large.\n"
 "\n"
 "Enfin, la Grande Terre, une terre aussi vaste que l'océan lui-même.\n"
-"\n"
 "Tout aussi mystérieuse.\n"
 "\n"
 "La tradition orale raconte que des dracans y prospéraient jadis jusqu'à "
 "l'époque des troubles.\n"
-"\n"
-"Presque tous périrent dans une calamité inconnue."
+"Presque tous périrent lors une calamité inconnue."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:96
-#, fuzzy
 msgid ""
 "If there our prey migrates, then there our prey will be most plentiful.\n"
 "\n"
@@ -1668,22 +1635,20 @@ msgstr ""
 "\n"
 "Avec à le vol que je gagnerai au tournoi, j’irai vers cette Grande Terre "
 "lointaine.\n"
-"\n"
-"Là, j'établirai mon nid, un phare guidant d'autres vols vers le salut."
+"Là, j'établirai mon nid, ce sera un phare guidant d'autres vols vers le "
+"salut."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:104
-#, fuzzy
 msgid ""
 "Gorlack, that will condemn Vladnir to destruction!\n"
 "\n"
 "He counts on us, his aspirants, to set eyries within his domain.\n"
 "Only with nigh allies can Flight Vladnir hold against the rogues!"
 msgstr ""
-"Gorlack, cela condamnera Vladnir à la destruction !\n"
+"Gorlack, cela condamnerait Vladnir à la destruction !\n"
 "\n"
-"Il compte sur nous, ses aspirants, pour établir des nids dans son domaine.\n"
-"\n"
+"Il compte sur nous, ses aspirants, pour établir des aires dans son domaine.\n"
 "Ce n’est qu’avec de proches alliés que le vol de Vladnir pourrait résister "
 "aux renégats !"
 
