@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: Battle for Wesnoth-1.16\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-11-20 00:47 UTC\n"
-"PO-Revision-Date: 2026-12-05 11:49+0100\n"
+"PO-Revision-Date: 2026-12-05 15:39+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: fr\n"
@@ -598,7 +598,6 @@ msgstr "Annuler"
 msgid "Welcome to the Great Continent"
 msgstr "Bienvenue sur le Grand Continent"
 
-
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:319
 msgid ""
@@ -606,10 +605,10 @@ msgid ""
 "combat, so explore at your leisure. To leave the overworld and preview or "
 "play a battle scenario, move Konrad to one of the marked hexes."
 msgstr ""
-"overworld_help^<b>Vous êtes sur la carte du monde.</b> Ici, pas de coût de "
-"déplacement ni de combat : explorez à votre guise. Pour quitter la carte et "
-"consulter l'aperçu d'un scénario de bataille ou le jouer, déplacez Konrad "
-"sur l'une des cases marquées."
+"<b>Vous êtes sur la carte du monde.</b> Ici, pas de coût de déplacement ni "
+"de combat : explorez à votre guise. Pour quitter la carte et consulter "
+"l'aperçu d'un scénario de bataille ou le jouer, déplacez Konrad sur l'une "
+"des cases marquées."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:335
@@ -619,10 +618,10 @@ msgid ""
 "more snow and ice, while summer battles are the opposite. It’s currently "
 "autumn."
 msgstr ""
-"overworld_help^À la fin de chaque scénario, la saison change. Les batailles "
-"hivernales se caractérisent par des nuits plus longues et des jours plus "
-"courts, souvent avec davantage de neige et de glace ; c'est l'inverse pour "
-"les batailles estivales. Nous sommes actuellement en automne."
+"À la fin de chaque scénario, la saison change. Les batailles hivernales se "
+"caractérisent par des nuits plus longues et des jours plus courts, souvent "
+"avec davantage de neige et de glace ; c'est l'inverse pour les batailles "
+"estivales. Nous sommes actuellement en automne."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:335
@@ -630,9 +629,8 @@ msgid ""
 "overworld_help^Each scenario provides unique rewards, as shown in its "
 "preview, and most will open new areas of the map to explore."
 msgstr ""
-"overworld_help^Chaque scénario offre des récompenses qui lui sont propres, "
-"indiquées dans son aperçu, et la plupart ouvrent de nouvelles zones de la "
-"carte à explorer."
+"Chaque scénario offre des récompenses qui lui sont propres, indiquées dans "
+"son aperçu, et la plupart ouvrent de nouvelles zones de la carte à explorer."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:354
@@ -641,10 +639,9 @@ msgid ""
 "before the finale. And Delfador and his elementals will only be around to "
 "help during your first battle, so choose wisely!"
 msgstr ""
-"overworld_help^Konrad n'a le temps de livrer qu'un nombre limité de "
-"batailles avant l'affrontement final. Et Delfador et ses élémentaux ne "
-"seront là pour l'aider que lors de votre première bataille : choisissez "
-"bien !"
+"Konrad n'a le temps de livrer qu'un nombre limité de batailles avant "
+"l'affrontement final. Et Delfador et ses élémentaux ne seront là pour "
+"l'aider que lors de votre première bataille : choisissez bien !"
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #. [lua]: wesnoth.wml_actions.display_lisar_tutorial

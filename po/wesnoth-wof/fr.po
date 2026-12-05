@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Winds_of_Fate-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-05 14:38+0100\n"
+"PO-Revision-Date: 2026-12-05 15:35+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -47,13 +47,12 @@ msgstr ""
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:21
-#, fuzzy
 msgid ""
 "<i>Features XP-based recall costs and frequent scenarios with no turn limits."
 "</i>"
 msgstr ""
-"<i>introduit des coûts de rappel basés sur l'XP et de fréquents scénarios "
-"sans limite de tours..</i>"
+"<i>Introduit des coûts de rappel basés sur l'XP et de fréquents scénarios "
+"sans limite de tours.</i>"
 
 #. [campaign]: id=Winds_of_Fate
 #: data/campaigns/Winds_of_Fate/_main.cfg:22
@@ -114,19 +113,16 @@ msgstr "Graphismes"
 
 #. [about]
 #: data/campaigns/Winds_of_Fate/about.cfg:38
-#, fuzzy
 msgid "Sound"
-msgstr "Bruit"
+msgstr "Son"
 
 #. [about]
 #: data/campaigns/Winds_of_Fate/about.cfg:46
-#, fuzzy
 msgid "Alpha Testing"
-msgstr "Alpha Test"
+msgstr "Tests alpha"
 
 #. [about]
 #: data/campaigns/Winds_of_Fate/about.cfg:86
-#, fuzzy
 msgid "Based on Wings of Victory by:"
 msgstr "D'après Wings of Victory de :"
 
@@ -978,13 +974,12 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:301
-#, fuzzy
 msgid ""
 "We shall retake the nigh watchtower before they do so.\n"
 "From there we rally a defense of our own."
 msgstr ""
-"Nous reprendrons la tour de guet avant eux.\n"
-"De là, nous établirons nos propres défenses."
+"Nous reprendrons la tour de guet voisine avant eux.\n"
+"De là, nous organiserons notre propre défense."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:306
@@ -1067,7 +1062,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/02_Reclamation.cfg:395
-#, fuzzy
 msgid "Clasher, fall in."
 msgstr "Cogneur, en formation."
 
@@ -1546,7 +1540,6 @@ msgstr "\"Orc\" est le nom que ces créatures se donnent entre elles."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:52
-#, fuzzy
 msgid "Hmm... ‘Ork chops’"
 msgstr "Hmm... des côtelettes d'orc"
 
@@ -1654,7 +1647,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/02x_Victory_Feast.cfg:112
-#, fuzzy
 msgid ""
 "Mine is a higher task, Karron.\n"
 "\n"
@@ -1837,7 +1829,6 @@ msgstr "........."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:404
-#, fuzzy
 msgid ""
 "Drakes!\n"
 "\n"
@@ -1863,7 +1854,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:417
-#, fuzzy
 msgid ""
 "This hope I offer you.\n"
 "There are lands beyond Morogor.\n"
@@ -1875,12 +1865,12 @@ msgid ""
 msgstr ""
 "Cet espoir, je vous l’apporte.\n"
 "Il existe des terres au-delà de Morogor.\n"
-"loin de ses tourments.\n"
+"Loin de ses tourments.\n"
 "\n"
 "Ce serment, je vous le fais.\n"
-"Je vous conduirai vers cette nouvelle route.\n"
+"Je vous conduirai sur la voie qui mène au-delà.\n"
 "Avec mon nouveau vol, je pars vers ces terres lointaines pour y établir mon "
-"aire!"
+"aire !"
 
 #. [message]: speaker=Vladnir
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:427
@@ -1889,19 +1879,17 @@ msgstr "Que la lutte commence..."
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:431
-#, fuzzy
 msgid ""
 "Upon the greatest of all lands my eyrie will stand.\n"
 "\n"
 "The Greatland of the east!"
 msgstr ""
-"Mon aire se dressera sur la plus grande de toutes les terres .\n"
+"Mon aire se dressera sur la plus grande de toutes les terres.\n"
 "\n"
-"La Grande Terre de l'Est !"
+"Les Grandes-Terres de l'Est !"
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:437
-#, fuzzy
 msgid ""
 "Await my summons.\n"
 "\n"
@@ -1925,7 +1913,6 @@ msgstr "Griffes de guerre"
 
 #. [object]
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:455
-#, fuzzy
 msgid ""
 "The finest work of the Morogor forges, these steel claws increase the damage "
 "of the wearer’s melee attack."
@@ -1935,7 +1922,6 @@ msgstr ""
 
 #. [effect]
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:459
-#, fuzzy
 msgid "war claws"
 msgstr "serres de guerre"
 
@@ -1971,18 +1957,17 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:31
-#, fuzzy
 msgid ""
 "... I never suspected you held the gliders in such esteem.\n"
 "That you had heard the Spoken Memories.\n"
 "\n"
 "Perhaps glider wisdom overlaps the many written Secrets your own caste wards."
 msgstr ""
-"... J'ignorais que vous teniez les tempêtes en si haute estime.\n"
-"Et que vous ayez entendu parler des mémoires révélées.\n"
+"… J'ignorais que vous teniez les tempêtes en si haute estime.\n"
+"Que vous connaissiez la tradition orale.\n"
 "\n"
-"Se peut-il que la sagesse des tempêtes couvre les mêmes secrets que les "
-"écrits de votre caste ?"
+"Peut-être la sagesse des tempêtes recoupe-t-elle les nombreux secrets écrits "
+"que garde votre caste."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:39
@@ -2050,7 +2035,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:86
-#, fuzzy
 msgid ""
 "Gorlack...\n"
 "There is a matter for which I must give counsel.\n"
@@ -2084,7 +2068,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:103
-#, fuzzy
 msgid ""
 "My friend, the price is yet to be paid.\n"
 "Beyond these isles is a world stranger than words can tell.\n"
@@ -2096,14 +2079,14 @@ msgid ""
 "With our Windpath well chosen."
 msgstr ""
 "Mon ami, le prix demeure à régler.\n"
-"Au-delà de ces îles s’étend un monde plus étrange que tout ce que l’on peut "
-"conter,\n"
+"Au-delà de ces îles s’étend un monde plus étrange que les mots ne sauraient "
+"le dire.\n"
 "Des choses oubliées depuis le Temps des Légendes.\n"
 "\n"
-"Lorsque nos pas fouleront la Grande Terre, ce lieu qui jadis faucha tant des "
-"nôtres…\n"
+"Lorsque nos pas fouleront les Grandes-Terres, ce lieu qui jadis faucha tant "
+"des nôtres…\n"
 "Nous devrons avancer avec la plus grande prudence.\n"
-"En suivant les bons courants d’air."
+"Avec une voie dans le vent bien choisie."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/03x_Final_Departure.cfg:114
@@ -2132,7 +2115,6 @@ msgstr "Voyage"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:18
-#, fuzzy
 msgid ""
 "To make ready for the journey, Gorlack cut loose every possible burden from "
 "his flight. The hulking armor of the clasher caste was forsaken. Provisions "
@@ -2144,7 +2126,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:21
-#, fuzzy
 msgid ""
 "Even then, half among the flight were unready to last such a journey. Those "
 "yet too young. Those with wounds still mending. To Karron’s bewilderment, "
@@ -2152,18 +2133,16 @@ msgid ""
 msgstr ""
 "Même ainsi, la moitié du vol n’était pas prête à endurer un tel voyage. Ceux "
 "encore trop jeunes. Ceux dont les blessures n’étaient pas encore refermées. "
-"À la stupéfaction de Karron, Gorlack lui confia ces êtres — un vol pour elle "
-"seule."
+"À la stupéfaction de Karron, Gorlack lui confia ceux-là — un vol à diriger, "
+"rien qu’à elle."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:24
-#, fuzzy
 msgid "At earliest dawn the Flight of Gorlack lifted skyward..."
 msgstr "Aux premières lueurs de l’aube, le Vol de Gorlack prit son essor…"
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:27
-#, fuzzy
 msgid ""
 "Flying over land darkly striped by long shadows of craggy peaks, with the "
 "light of a warm new sun between..."
@@ -2174,7 +2153,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:30
-#, fuzzy
 msgid ""
 "Soaring over a sea bright as the sky above, the airy world far around "
 "suspending them under a midday sun..."
@@ -2185,7 +2163,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:33
-#, fuzzy
 msgid ""
 "Skimming just above the glassy moonlit ocean, their wingwakes rippling "
 "behind..."
@@ -2195,7 +2172,6 @@ msgstr ""
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:36
-#, fuzzy
 msgid "So forth the journey persisted."
 msgstr "Et le voyage se prolongea ainsi."
 
@@ -2271,9 +2247,8 @@ msgstr ""
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:170
-#, fuzzy
 msgid "Clashers cannot be recruited or recalled"
-msgstr "Recruter et rappeler des cogneurs dracans est impossible"
+msgstr "Impossible de recruter ou de rappeler des cogneurs"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:173
@@ -2282,7 +2257,6 @@ msgstr "C'est l'été, les journées sont plus longues"
 
 #. [message]: speaker=Shussek
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:184
-#, fuzzy
 msgid "Ssssss! Leave our reef, fish imps."
 msgstr "Ssssss ! Ouste de nos récifs, rebut des océans."
 
@@ -2297,16 +2271,16 @@ msgstr ""
 
 #. [message]: speaker=Nemas
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:208
-#, fuzzy
 msgid "My liege! Drakes have made landfall to your south!"
 msgstr "Mon seigneur ! Des dracans ont atterri au sud de nos positions!"
 
 #. [message]: speaker=Poseira
 #. By ‘rocks’ he is referring to the Morogor Archipelago in a belittling way.
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:213
-#, fuzzy
 msgid "Drakes?! By the gods, how can they be out this far from their rocks?"
-msgstr "Des dracans ? Comment peuvent-ils être si éloignés de leurs rochers ? "
+msgstr ""
+"Des dracans ?! Par tous les dieux, comment peuvent-ils s’aventurer si loin "
+"de leurs rochers ?"
 
 #. [message]: speaker=Shussek
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:219
@@ -2423,7 +2397,6 @@ msgstr "Une trêve avec des proies..."
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:287
-#, fuzzy
 msgid ""
 "Grant me your trust, for alien possibilities exist in this wider world.\n"
 "\n"
@@ -2433,8 +2406,8 @@ msgid ""
 "Otherwise, having not summoned us here, they will assume us allies of the "
 "merfolk."
 msgstr ""
-"Accorde‑moi ta confiance, car des alternatives imprévisibles existent dans "
-"ce vaste monde.\n"
+"Accorde‑moi ta confiance, car ce vaste monde recèle des possibilités "
+"insoupçonnées.\n"
 "\n"
 "Si nous n’abattons aucun de ces serpents, je pourrais rallier leur chef à "
 "notre cause.\n"
@@ -2451,7 +2424,6 @@ msgstr "Je vais y réfléchir."
 
 #. [message]: speaker=Nemas
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:306
-#, fuzzy
 msgid "My liege, permission to engage the drakes?"
 msgstr ""
 "Mon seigneur, Je vous demande la permission d'engager le combat avec les "
@@ -2575,7 +2547,6 @@ msgstr "(<i>burp</i>)"
 
 #. [message]: speaker=Shussek
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:430
-#, fuzzy
 msgid "Behold your doom!"
 msgstr "Contemplez votre perte !"
 
@@ -2682,7 +2653,6 @@ msgstr ""
 
 #. [message]: speaker=Shussek
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:560
-#, fuzzy
 msgid "You have a deal, sky monster. Merfolk will float dead on the waves!"
 msgstr ""
 "C'est entendu, monstre céleste. Les ondins morts vont couvrir les flots!"
@@ -2839,7 +2809,6 @@ msgstr "Oxepotex"
 
 #. [message]: speaker=Oxepotex
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:255
-#, fuzzy
 msgid "I am Oxepotex! Massster tamer of beassstsss big and sssmall."
 msgstr ""
 "C'essst que moi : Oxepotex, le maître dompteur des bêtes grandes et petites."
@@ -2911,7 +2880,6 @@ msgstr "les caresser."
 
 #. [message]: speaker=Tidbit
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:336
-#, fuzzy
 msgid "<i>squeak</i>"
 msgstr "<i>piaillement</i>"
 
@@ -2961,9 +2929,8 @@ msgstr "Mort de Zedrix"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:451
-#, fuzzy
 msgid "Recruiting and recalling are not possible"
-msgstr "Recruter et rappeler est impossible"
+msgstr "Impossible de recruter ou de rappeler"
 
 #. [note]
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:454
@@ -2976,7 +2943,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:463
-#, fuzzy
 msgid ""
 "It is here I shall plant my eyrie.\n"
 "\n"
@@ -3011,7 +2977,6 @@ msgstr ""
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:481
-#, fuzzy
 msgid ""
 "There is some commotion below us...\n"
 "\n"
@@ -3021,13 +2986,12 @@ msgid ""
 msgstr ""
 "Quelle est cette agitation en bas ?\n"
 "\n"
-"Des nouveaux-nés !\n"
-"Ce sont des nouveaux-nés en bas.\n"
-"Et ils ont l'air d'avoir bien besoin d'aide."
+"Des nouveau-nés !\n"
+"Il y a des nouveau-nés juste en dessous.\n"
+"Ils ont l'air d'avoir grand besoin d'aide !"
 
 #. [message]: speaker=Rhynnin
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:497
-#, fuzzy
 msgid ""
 "Excellent, we have them surrounded once more. This time do not allow any to "
 "slip through; the King will have every one of their green heads for his "
@@ -3072,7 +3036,6 @@ msgstr ""
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:572
-#, fuzzy
 msgid ""
 "He returns! Noble Shek’kahan returns from ssspirit realm to sssave usssss! "
 "(<i>chirping sob</i>)"
@@ -3419,7 +3382,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05_Threshold.cfg:854
-#, fuzzy
 msgid ""
 "Upon this isle, I hereby Proclaim my Eyrie.\n"
 "\n"
@@ -3556,7 +3518,6 @@ msgstr ""
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:160
-#, fuzzy
 msgid ""
 "We have not yet the provisions for three flights within this domain.\n"
 "There could be hunger before the next moon!"
@@ -3658,7 +3619,6 @@ msgstr ""
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:246
-#, fuzzy
 msgid ""
 "Not nonsssenssse! Creatures you sssaw call themssselves ‘humans’. They are "
 "lumbering, brutish, odiousss monsssters covered in moissst ssskin of toad. "
@@ -3683,7 +3643,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:252
-#, fuzzy
 msgid ""
 "Gorlack, we should harvest them.\n"
 "There is meat enough there to feed our three flights a full year."
@@ -3694,7 +3653,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:259
-#, fuzzy
 msgid ""
 "Resha has advised against further encounters with humans until more is known "
 "of them.\n"
@@ -3710,7 +3668,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:265
-#, fuzzy
 msgid ""
 "You speak with Resha’s fearful tongue.\n"
 "\n"
@@ -3795,7 +3752,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:311
-#, fuzzy
 msgid ""
 "It is for this present moment that I recall the past!\n"
 "\n"
@@ -3809,7 +3765,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:318
-#, fuzzy
 msgid ""
 "Gorlack... look across this narrow sea before us.\n"
 "\n"
@@ -3823,7 +3778,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:325
-#, fuzzy
 msgid "Dominant Gorlack, pray tell what glorious dream you see."
 msgstr "Dominant Gorlack, daigne me révéler quel rêve glorieux tu entrevois."
 
@@ -3926,7 +3880,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:182
-#, fuzzy
 msgid ""
 "You have returned from patrol with fortunate timing, Resha.\n"
 "These creatures are to be our prey.\n"
@@ -3942,7 +3895,6 @@ msgstr ""
 
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:190
-#, fuzzy
 msgid ""
 "Gorlack, this is terribly unwise!\n"
 "\n"
@@ -4001,7 +3953,6 @@ msgstr "Ils se déplacent en hordes..."
 #. [message]: speaker=Vorlyan
 #. Here “wesfolk traveller” is used in the same way as “Irish traveller”, which is a real life culture the wesfolk are likely based on. There is lingering animosity between the islefolk and wesfolk, so he means it in a mildly negative sense.
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:258
-#, fuzzy
 msgid ""
 "Captain, ride east and order Carcyn Fisher to put his people on the boats "
 "and evacuate upriver. Tell that wesfolk traveller if he ignores <i>this</i> "
@@ -4014,7 +3965,6 @@ msgstr ""
 
 #. [message]: speaker=Vorlyan
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:263
-#, fuzzy
 msgid ""
 "Then go upriver yourself, all the way to Fort Weldyn. Bring word of our "
 "situation directly to King Haldric the Dragonbane."
@@ -4069,7 +4019,6 @@ msgstr "Hélas ! Karron est tombé."
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:415
-#, fuzzy
 msgid ""
 "Fort Elenssse burns, gone forever! My hatchplace is free and my people can "
 "return to live here again. Sssaurian Empire will lassst thirteen millennia "
@@ -4143,7 +4092,6 @@ msgstr ""
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/06_Landfall.cfg:456
-#, fuzzy
 msgid ""
 "With these humans dead, ssspiritsss of my brood sssisssters feel sssome "
 "peace... but humans were only hirelings for elves, yesssss, elves mussst "
@@ -5896,7 +5844,6 @@ msgstr ""
 
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:177
-#, fuzzy
 msgid ""
 "We shall set camp there...\n"
 "Where the wounded land bleeds its warming ichor...\n"
@@ -5961,7 +5908,6 @@ msgstr "C'est magnifique."
 
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:340
-#, fuzzy
 msgid ""
 "It is a drakekin.\n"
 "Few have beheld such a being since the Time of Legend."
@@ -5971,7 +5917,6 @@ msgstr ""
 
 #. [message]
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:345
-#, fuzzy
 msgid ""
 "With our own eyes we behold a drakekin...\n"
 "\n"
@@ -5979,12 +5924,11 @@ msgid ""
 msgstr ""
 "Nous voyons de nos propres yeux un dracanide…\n"
 "\n"
-"C’est lui, le dracanide, qui nous a mené hors des étendues au clair de Lune, "
-"au Temps du Destin."
+"C’est lui, le dracanide, qui nous a menés hors des étendues au clair de "
+"Lune, au Temps du Destin."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:353
-#, fuzzy
 msgid ""
 "I know you are here, weakling Shek’kahan! You know better than to intrude "
 "upon my domain, Brother! Even if I must search this entire valley, I will "
@@ -7115,7 +7059,6 @@ msgstr "Chacune de mes treize années pèse sur mes vieux os !"
 
 #. [message]: speaker=unit
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:531
-#, fuzzy
 msgid "???"
 msgstr "???"
 
@@ -7328,7 +7271,6 @@ msgstr "Tempêtes ! Engagez le combat !"
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:657
-#, fuzzy
 msgid ""
 "Burners...\n"
 "\n"
@@ -7708,7 +7650,6 @@ msgstr "abordage"
 # wikipedia: "The onager, also known as hemione". Hein ?
 #. [attack]: type=fire
 #: data/campaigns/Winds_of_Fate/units/Outrigger.cfg:63
-#, fuzzy
 msgid "onager"
 msgstr "onagre"
 
@@ -7795,13 +7736,11 @@ msgstr "plumes coupantes"
 
 #. [unit_type]: id=Wyrm, race=monster
 #: data/campaigns/Winds_of_Fate/units/Wyrm.cfg:5
-#, fuzzy
 msgid "Wyrm"
 msgstr "Vouivre"
 
 #. [unit_type]: id=Wyrm, race=monster
 #: data/campaigns/Winds_of_Fate/units/Wyrm.cfg:9
-#, fuzzy
 msgid ""
 "Wyrms are strange beasts, stout serpents with wings, but no legs. They are "
 "relatively rare, and their presence is attributed to some eccentric wizard "
@@ -7816,7 +7755,6 @@ msgstr ""
 
 #. [attack]: type=pierce
 #: data/campaigns/Winds_of_Fate/units/Wyrm.cfg:74
-#, fuzzy
 msgid "fangs"
 msgstr "crocs"
 
@@ -7864,8 +7802,6 @@ msgstr "Mon dragon, je n'ai pas été à la hauteur..."
 # [revue 1.20] Ancienne traduction : Intendant
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:80
-#, fuzzy
-#| msgid "Intendant"
 msgid "fighter intendant"
 msgstr "intendant combattant"
 
@@ -7873,8 +7809,6 @@ msgstr "intendant combattant"
 # [revue 1.20] Ancienne traduction : Intendant
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:108
-#, fuzzy
-#| msgid "Intendant"
 msgid "clasher intendant"
 msgstr "intendant cogneur"
 
@@ -7891,7 +7825,6 @@ msgstr "Saphir de glace"
 
 #. [object]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:219
-#, fuzzy
 msgid "This sapphire grants the bearer a ranged cold attack!"
 msgstr "Ce saphir donne à son possesseur une attaque à distance en froid!"
 
