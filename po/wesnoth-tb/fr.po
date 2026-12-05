@@ -1812,6 +1812,7 @@ msgstr ""
 msgid "A Tale of Two Brothers — Epilogue"
 msgstr "L'Histoire de deux frères - Épilogue"
 
+# [corrigé 1.20] Année fausse : 365, pas 363 (« deux ans » après 363).
 #. [part]
 #: data/campaigns/Two_Brothers/scenarios/05_Epilogue.cfg:18
 msgid ""
@@ -1828,7 +1829,7 @@ msgid ""
 "But as the company and I are passing through this part of the kingdom with a "
 "new patron, I have asked leave of him to visit my brother and he gave it."
 msgstr ""
-"22 IX, 363 ap. W.\n"
+"22 IX, 365 ap. W.\n"
 "Extrait du journal d'Arvith de Maghre\n"
 "\n"
 "Maghre est bien plus beau que la dernière fois où je l'ai vu. Baran a fait "
@@ -1843,6 +1844,7 @@ msgstr ""
 "avec un nouveau commandant, je lui ai demandé la permission d'aller rendre "
 "visite à mon frère, qu'il m'a accordée."
 
+# [corrigé 1.20] Année fausse : 365, pas 363.
 #. [part]
 #: data/campaigns/Two_Brothers/scenarios/05_Epilogue.cfg:27
 msgid ""
@@ -1856,7 +1858,7 @@ msgid ""
 "\n"
 "In the meantime, though, it’s good to relax and enjoy the peace."
 msgstr ""
-"22 IX, 363 ap. W.\n"
+"22 IX, 365 ap. W.\n"
 "Extrait du journal d'Arvith de Maghre\n"
 "\n"
 "Ce commandant est, avant toute chose, un elfe. Je n'aurais jamais pensé "

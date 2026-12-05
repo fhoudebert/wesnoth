@@ -1541,6 +1541,7 @@ msgstr "Vous n'avez plus de temps."
 msgid "Meeting of the Minds"
 msgstr "Rencontre des Grands Esprits"
 
+# [corrigé 1.20] Date : « YW » non traduit (« ap. W. » partout ailleurs).
 #. [part]
 #: data/campaigns/Secrets_of_the_Ancients/scenarios/07_Meeting_of_the_Minds.cfg:10
 msgid ""
@@ -1550,7 +1551,7 @@ msgid ""
 "Patches of fungus on the wall gave off a feeble glow that kept me from "
 "stumbling too badly. Finally I saw a brighter light up ahead."
 msgstr ""
-"09/04/23 YW :\n"
+"09/04/23 ap. W. :\n"
 "\n"
 "Le tunnel au fond de la grotte devint exigu et se prolongeait un bon moment. "
 "Des plaques fongiques sur le mur renvoyaient une faible lueur m'empêchant de "

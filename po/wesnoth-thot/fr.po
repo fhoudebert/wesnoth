@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: The_Hammer_of_Thursagan-1.12\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-11-20 00:47 UTC\n"
-"PO-Revision-Date: 2024-08-04 12:25+0200\n"
+"PO-Revision-Date: 2026-12-05 12:06+0100\n"
 "Last-Translator: alberic89 <alberic89@gmx.com>\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.4.2\n"
 
 # Mise en fuzzy pour informer l'utilisateur de la traduction partielle.
 # Supprimer le fuzzy (sans changement) quand la traduction est complète.
@@ -573,20 +573,18 @@ msgid "In the name of the Alliance, quit these lands now!"
 msgstr "Au nom de l'Alliance, quittez ces terres tout de suite !"
 
 # incomplet
+# [revue 1.20] Phrase ajoutée ; « To the dark gods with you » = « au diable », pas « malgré vos divinités ».
+# [revue 1.20] Ancienne traduction : Nous irons où bon nous semble et nous prendrons ce qu'il nous plaira, petit cabot orc ! Et ça malgré vos divinités des ténèbres et votre précieuse « Alliance ».
 #. [message]: speaker=Gorthas
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/03_Strange_Allies.cfg:128
-#, fuzzy
-#| msgid ""
-#| "We will fare where we will and take what we will, dog of an orc. To the "
-#| "Dark Gods with you and your precious ‘Alliance’."
 msgid ""
 "We will fare where we will and take what we will, dog of an orc. To the dark "
 "gods with you and your precious ‘Alliance’. Even your own kind are fed up "
 "with your peacemaking!"
 msgstr ""
-"Nous irons où bon nous semble et nous prendrons ce qu'il nous plaira, petit "
-"cabot orc ! Et ça malgré vos divinités des ténèbres et votre précieuse "
-"« Alliance »."
+"Nous irons où bon nous semble et nous prendrons ce qu'il nous plaira, cabot "
+"d'orc ! Au diable, toi et ta précieuse « Alliance ». Même les tiens en ont "
+"assez de tes histoires de paix !"
 
 #. [message]
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/03_Strange_Allies.cfg:132
@@ -700,17 +698,16 @@ msgstr ""
 "cette victoire, nous devons aller vers l'est."
 
 # incomplet
+# [revue 1.20] Phrase ajoutée (loups).
+# [revue 1.20] Ancienne traduction : Vers l'est, hein ? Vous ne trouverez pas beaucoup d'amis dans cette direction. Faites attention.
 #. [message]: speaker=Marth-Tak
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/03_Strange_Allies.cfg:232
-#, fuzzy
-#| msgid ""
-#| "East, eh? You won’t find many friends in that direction. Travel safely."
 msgid ""
 "East, eh? You won’t find many friends in that direction. There’s talk of "
 "wolves, and worse. Travel safely."
 msgstr ""
 "Vers l'est, hein ? Vous ne trouverez pas beaucoup d'amis dans cette "
-"direction. Faites attention."
+"direction. On parle de loups, et de pire encore. Faites attention."
 
 #. [scenario]: id=04_High_Pass
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/04_High_Pass.cfg:5
@@ -718,32 +715,30 @@ msgid "High Pass"
 msgstr "La Haute Passe"
 
 # incomplet
+# [revue 1.20] Destination changée : vers le nord, dans les Montagnes Centrales (terme de wesnoth-help).
+# [revue 1.20] Ancienne traduction : Aiglondur et ses troupes repartirent vers l'extrême est des territoires contrôlés par l'Alliance du Nord. Certains soldats faisaient toujours une drôle de mine, perplexes de s'être battus avec les orcs plutôt que contre eux.
 #. [part]
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/04_High_Pass.cfg:21
-#, fuzzy
-#| msgid ""
-#| "Aiglondur and his troop, some still shaking their heads dubiously at the "
-#| "very notion of fighting alongside orcs rather than against them, "
-#| "continued east to the easternmost edge of the Northern Alliance’s lands."
 msgid ""
 "Aiglondur and his troop, some still shaking their heads dubiously at the "
 "very notion of fighting alongside orcs rather than against them, continued "
 "north into the snow-covered peaks of the Heart Mountains."
 msgstr ""
-"Aiglondur et ses troupes repartirent vers l'extrême est des territoires "
-"contrôlés par l'Alliance du Nord. Certains soldats faisaient toujours une "
-"drôle de mine, perplexes de s'être battus avec les orcs plutôt que contre "
-"eux."
+"Aiglondur et ses troupes, dont certains secouaient encore la tête, perplexes "
+"à l'idée de combattre aux côtés des orcs plutôt que contre eux, "
+"poursuivirent vers le nord, dans les sommets enneigés des Montagnes "
+"Centrales."
 
 # Pas de reference à "High Pass" dans #help
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « à mi-chemin » → « à deux mois de marche » (information de récit).
 #. [message]: speaker=Angarthing
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/04_High_Pass.cfg:118
 msgid ""
 "Behold, the High Pass. By the old maps, we are two months’ journey from Kal "
 "Kartha here."
 msgstr ""
-"Regardez ! La Haute Passe. À en croire les vieilles cartes, nous voici à mi-"
-"chemin de Kal Kartha."
+"Regardez ! La Haute Passe. À en croire les vieilles cartes, nous voici à "
+"deux mois de marche de Kal Kartha."
 
 #. [message]: speaker=Aiglondur
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/04_High_Pass.cfg:122
@@ -911,13 +906,15 @@ msgstr ""
 "Maître Perrin ! Un mage sort de la Haute Passe avec une compagnie de nains. "
 "Ils sont bien armés, mais ils ne semblent pas belliqueux."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « Ce doit être Ratheln » → « Des secours, si la chance nous sourit ».
+# [revue 1.20] Proposition : Des secours, si la chance est avec nous. Salut ! Vous, sur la route ! Qui vient ainsi armé dans notre vallée ?
 #. [message]: speaker=Master Perrin
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/05_Mages_and_Drakes.cfg:127
 msgid ""
 "Help, if we are fortunate. Hail! You on the road! Who comes bearing arms "
 "into our valley?"
 msgstr ""
-"Ce doit être Ratheln, je m'y attendais. Salut ! Vous, sur la route ! Qui "
+"Des secours, si la chance est avec nous. Salut ! Vous, sur la route ! Qui "
 "vient ainsi armé dans notre vallée ?"
 
 #. [message]: speaker=Glashal
@@ -1085,26 +1082,28 @@ msgstr "Nains masqués"
 msgid "Peasants"
 msgstr "Paysans"
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : réplique réécrite.
+# [revue 1.20] Proposition : Les cartes indiquent un village tout proche. Leur forteresse devrait être juste devant nous, mais quelque chose cloche.
 #. [message]: speaker=Angarthing
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/06_Fear.cfg:131
 msgid ""
 "The maps show a village nearby. Their keep should be just ahead, but "
 "something doesn’t feel right."
 msgstr ""
-"Nous devrions être proches des campagnes cultivées voisines de Kal Kartha, "
-"mais quelque chose cloche ici."
+" Les cartes indiquent un village tout proche. Leur forteresse devrait être "
+"juste devant nous, mais quelque chose cloche."
 
 # incomplet
+# [revue 1.20] Phrase ajoutée.
+# [revue 1.20] Ancienne traduction : C'est trop calme... et puis je crois sentir une odeur de fumée portée par la brise.
 #. [message]: speaker=Aiglondur
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/06_Fear.cfg:135
-#, fuzzy
-#| msgid "It’s too quiet... and I think I smell traces of smoke on the wind."
 msgid ""
 "It’s too quiet... and I think I smell traces of smoke on the wind. There has "
 "been fire near here recently, and not a clean one."
 msgstr ""
 "C'est trop calme... et puis je crois sentir une odeur de fumée portée par la "
-"brise."
+"brise. Il y a eu un incendie près d'ici, récemment, et pas un feu ordinaire."
 
 #. [message]: speaker=Aiglondur
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/06_Fear.cfg:139
@@ -1151,14 +1150,16 @@ msgid "The masked dwarves. Killing, burning, kidnapping. Look..."
 msgstr ""
 "Des nains masqués. Ils tuent, ils incendient, ils enlèvent. Regardez..."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : le nom d'Ollin n'est plus donné (« un homme au bras cassé »).
+# [revue 1.20] Proposition : Salut à vous, frères nains ! Nous recherchons un fuyard humain, un homme au bras cassé. L'avez-vous aperçu ? Notre maître exige sa vie.
 #. [message]: role=masked_speaker
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/06_Fear.cfg:249
 msgid ""
 "Fellow dwarves, hail! We’re looking for a human refugee, a male with a "
 "broken arm. Have you seen him? Our master demands his life."
 msgstr ""
-"Salut à vous, frères nains ! Nous recherchons un fuyard humain appelé Ollin. "
-"L'avez-vous aperçu ? Notre maître exige sa vie."
+"Salut à vous, frères nains ! Nous recherchons un fuyard humain, un homme au "
+"bras cassé. L'avez-vous aperçu ? Notre maître exige sa vie."
 
 #. [message]: speaker=Aiglondur
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/06_Fear.cfg:253
@@ -1384,21 +1385,17 @@ msgid ""
 msgstr "Une délégation de l'alliance du Nord qui cherche à aller à Kal Kartha."
 
 # incomplet
+# [revue 1.20] « les masqués » → « la guerre à l'est » ; « aucun nains » → « aucun nain ».
+# [revue 1.20] Ancienne traduction : Nous autorisons peu d'étrangers dans nos forêts, et aucun nains depuis que ceux qui se masquent ont commencé à perturber nos frontières orientales. Aucun porteur de haches ne s'approchera de nos arbres. Retournez d'où vous venez !
 #. [message]: speaker=Elurin
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/07_Forbidden_Forest.cfg:216
-#, fuzzy
-#| msgid ""
-#| "We allow few outsiders in our forest paths, and no dwarves since the "
-#| "masked ones began to trouble our eastern margins. No axe-bearers shall "
-#| "come near our trees. Return whence you came!"
 msgid ""
 "We allow few outsiders in our forest paths, and no dwarves since the war in "
 "the east. No axe-bearers shall come near our trees. Return whence you came!"
 msgstr ""
-"Nous autorisons peu d'étrangers dans nos forêts, et aucun nains depuis que "
-"ceux qui se masquent ont commencé à perturber nos frontières orientales. "
-"Aucun porteur de haches ne s'approchera de nos arbres. Retournez d'où vous "
-"venez !"
+"Nous autorisons peu d'étrangers dans nos forêts, et aucun nain depuis la "
+"guerre à l'est. Aucun porteur de haches ne s'approchera de nos arbres. "
+"Retournez d'où vous venez !"
 
 #. [message]: speaker=Aiglondur
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/07_Forbidden_Forest.cfg:221
@@ -1566,16 +1563,15 @@ msgstr ""
 "reviendrons."
 
 # incomplet
+# [revue 1.20] Réplique changée.
+# [revue 1.20] Ancienne traduction : Mes hommages, frères nains ! Kal Kartha toute entière vous remercie pour votre aide providentielle.
 #. [message]: speaker=Dulcatulos
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/08_The_Siege_of_Kal_Kartha.cfg:351
-#, fuzzy
-#| msgid ""
-#| "Hail, fellow dwarves. All Kal Kartha thanks you for your timely rescue."
 msgid ""
 "Hail, fellow dwarves! Well fought, and our thanks; we were sorely pressed."
 msgstr ""
-"Mes hommages, frères nains ! Kal Kartha toute entière vous remercie pour "
-"votre aide providentielle."
+"Salut à vous, frères nains ! Bien combattu, et merci ; nous étions en bien "
+"mauvaise posture."
 
 #. [message]: speaker=Dulcatulos
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/08_The_Siege_of_Kal_Kartha.cfg:355
@@ -1837,14 +1833,10 @@ msgstr ""
 "puis les elfes, tous périront, exceptés les élus !"
 
 # incomplet
+# [revue 1.20] « Hundreds » (centaines, pas milliers) ; ajout de « Take the Knalgans, and Dulcatulos too! ».
+# [revue 1.20] Ancienne traduction : Et vous avez scellé votre destin. J'ai déjà tissé un filet avec le sang de milliers de moins-que-rien autour du marteau contenant l'âme des nains. Vous et vos nouveaux amis serez le dernier sacrifice nécessaire pour unir toute la race naine sous ma bannière. SAISISSEZ-VOUS D'EUX !
 #. [message]: speaker=Karrag
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/09_The_Court_of_Karrag.cfg:300
-#, fuzzy
-#| msgid ""
-#| "And you have sealed your doom. Hundreds of dirtgrubbers have already died "
-#| "to weave a web of blood around the Hammer and the soul of the dwarves. "
-#| "You and your new friends will be the last sacrifices I require to bind "
-#| "the entire dwarvish race to my purpose. TAKE THEM!"
 msgid ""
 "And you have sealed your doom. Hundreds of dirtgrubbers have already died to "
 "weave a web of blood around the Hammer and the soul of the dwarves. You and "
@@ -1852,10 +1844,11 @@ msgid ""
 "dwarvish race to my purpose. Take the Knalgans, and Dulcatulos too! TAKE "
 "THEM!"
 msgstr ""
-"Et vous avez scellé votre destin. J'ai déjà tissé un filet avec le sang de "
-"milliers de moins-que-rien autour du marteau contenant l'âme des nains. Vous "
-"et vos nouveaux amis serez le dernier sacrifice nécessaire pour unir toute "
-"la race naine sous ma bannière. SAISISSEZ-VOUS D'EUX !"
+"Et vous avez scellé votre destin. Des centaines de moins-que-rien sont déjà "
+"morts pour tisser une toile de sang autour du Marteau et de l'âme des nains. "
+"Vous et vos nouveaux amis serez le dernier sacrifice nécessaire pour plier "
+"toute la race naine à ma volonté. Prenez les Knalgans, et Dulcatulos aussi ! "
+"SAISISSEZ-VOUS D'EUX !"
 
 #. [message]: speaker=narrator
 #: data/campaigns/The_Hammer_of_Thursagan/scenarios/09_The_Court_of_Karrag.cfg:346
@@ -2799,10 +2792,12 @@ msgid "Oh no! Without a loremaster we cannot complete our mission!"
 msgstr ""
 "Non ! Sans maître du savoir, nous ne pourrons pas remplir notre mission !"
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « back home ».
+# [revue 1.20] Proposition : Aaarrgh ! Que vont devenir mes étudiants, là-bas…
 #. [message]: speaker=Ratheln
 #: data/campaigns/The_Hammer_of_Thursagan/utils/herodeaths.cfg:47
 msgid "Aaarrgh! What will become of my students back home..."
-msgstr "Aaarrgh ! Mes étudiants… que vont-ils devenir ?"
+msgstr "Aaarrgh ! Mes étudiants… que vont-ils devenir là-bas…?"
 
 #. [message]: speaker=Dulcatulos
 #: data/campaigns/The_Hammer_of_Thursagan/utils/herodeaths.cfg:60

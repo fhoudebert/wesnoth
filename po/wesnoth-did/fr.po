@@ -7032,6 +7032,7 @@ msgstr ""
 msgid "corpse launcher"
 msgstr "leveur de zombis"
 
+# [corrigé 1.20] Chiffre faux : 15 dégâts d’impact, pas 11 (et « chaque de zombi »).
 #. [attacks]: id=did_corpse_launcher
 #: data/campaigns/Descent_Into_Darkness/utils/abilities.cfg:487
 msgid ""
@@ -7040,8 +7041,8 @@ msgid ""
 "corpse) to the target on top of this attack’s base damage."
 msgstr ""
 "À votre tour, les unités ennemies ne pourront pas riposter contre cette "
-"attaque. Cette attaque use 3 PV de chaque de zombi allié adjacent pour "
-"générer 11 dégâts d’impact (par zombi) sur la cible en plus des dégâts de "
+"attaque. Cette attaque consomme 3 PV de chaque zombi allié adjacent pour "
+"infliger 15 dégâts d’impact (par zombi) à la cible en plus des dégâts de "
 "base de l’attaque."
 
 #. [leadership]: id=did_consumption

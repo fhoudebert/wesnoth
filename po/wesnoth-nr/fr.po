@@ -5,7 +5,7 @@ msgstr ""
 "Project-Id-Version: Northern_Rebirth-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2024-01-22 08:57+0100\n"
+"PO-Revision-Date: 2026-12-05 12:18+0100\n"
 "Last-Translator: alberic89 <alberic89@gmx.com>\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -13,7 +13,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.8\n"
+"X-Generator: Poedit 3.4.2\n"
 
 # Laisser en fuzzy tant que la campagne n'est pas complète.
 # On traduit Dwarven Doors par **les** Porte**s**  des Nains au pluriel !
@@ -1057,35 +1057,42 @@ msgstr "Ils nous attaquent !"
 msgid "Destroy them!"
 msgstr "Détruisez-les !"
 
+# [revue 1.20] « door » → « gate » (portail/grille).
+# [revue 1.20] Proposition : Un vieux portail... il semble que les trolls n'ont pas réussi à l'ouvrir.
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:548
 msgid "An ancient gate... it seems the trolls were unable to open it."
 msgstr ""
-"Une vieille porte... il semble que les trolls n'ont pas réussi à l'ouvrir."
+"Un vieux portail... il semble que les trolls n'ont pas réussi à l'ouvrir."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « door » → « gate ».
+# [revue 1.20] Proposition : Hé, regardez, un vieux portail. Les trolls semblent avoir été trop stupides pour comprendre comment l'ouvrir.
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:554
 msgid ""
 "Hey look, it’s an ancient gate. It seems the trolls were too stupid to "
 "figure out how to open it."
 msgstr ""
-"Hé, regardez, une vieille porte. Les trolls semblent avoir été trop stupides "
+"Hé, regardez, un vieux portail. Les trolls semblent avoir été trop stupides "
 "pour comprendre comment l'ouvrir."
 
+# [revue 1.20] « door » → « gate ».
+# [revue 1.20] Proposition : Un vieux portail... il semble que les squelettes n'ont pas tenté de l'ouvrir.
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:571
 msgid "An ancient gate... it seems the skeletons did not bother opening it."
 msgstr ""
-"Une vieille porte... il semble que les squelettes n'ont pas tenté de "
-"l'ouvrir."
+"Un vieux portail... il semble que les squelettes n'ont pas tenté de l'ouvrir."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « door » → « gate ».
+# [revue 1.20] Proposition : Hé, regardez, un vieux portail. Les squelettes semblent avoir été trop stupides pour savoir comment l'ouvrir.
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:577
 msgid ""
 "Hey look, it’s an ancient gate. It seems the skeletons were too stupid to "
 "find out how to open it."
 msgstr ""
-"Hé, regardez, une vieille porte. Les squelettes semblent avoir été trop "
+"Hé, regardez, un vieux portail. Les squelettes semblent avoir été trop "
 "stupides pour savoir comment l'ouvrir."
 
 #. [message]: speaker=Tallin
@@ -1131,22 +1138,25 @@ msgstr "La vieille porte s’ouvre, révélant un tunnel étroit."
 msgid "Another gate... I guess I’ll kick it down like the other one."
 msgstr "Encore une porte… Je suppose que je vais la défoncer comme l’autre."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « door » → « gate ».
+# [revue 1.20] Proposition : Au bout du passage se trouve un autre portail. Je vais essayer de l'ouvrir.
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:689
 msgid "On the end of the passage is another gate. I will try to open it."
 msgstr ""
-"À la fin du passage se trouve une autre porte. Je vais essayer de l'ouvrir."
+"Au bout du passage se trouve un autre portail. Je vais essayer de l'ouvrir."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:703
 msgid "Another one. I’ll kick this one down too."
 msgstr "Encore une… Je vais défoncer celle-ci aussi."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « door » → « gate ».
+# [revue 1.20] Proposition : Voici un portail semblable au précédent. Je vais essayer de l'ouvrir.
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:709
 msgid "Here is a similar gate to the one before. I will try to open it."
-msgstr ""
-"Il y a une porte identique à la précédente. Je vais essayer de l'ouvrir."
+msgstr "Voici un portail semblable au précédent. Je vais essayer de l'ouvrir."
 
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/02_01_Infested_Caves.cfg:750
@@ -3340,10 +3350,11 @@ msgstr "Ah ! Un fantôme !"
 msgid "Who are you that dares to venture down these tunnels?"
 msgstr "Mais qui donc ose s'aventurer dans ces profonds tunnels ?"
 
+# [corrigé 1.20] Point final manquant.
 #. [message]: speaker=Tallin
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2157
 msgid "I am Tallin."
-msgstr "Je suis Tallin"
+msgstr "Je suis Tallin."
 
 #. [message]: speaker=unit
 #: data/campaigns/Northern_Rebirth/scenarios/05a_01_The_Pursuit.cfg:2163
@@ -6040,6 +6051,8 @@ msgstr ""
 "cavernes, et ils ont réussi à libérer les nains du siège des trolls et des "
 "morts-vivants."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « Lord » ajouté devant Tallin.
+# [revue 1.20] Proposition : Après cela, le seigneur Tallin et sa petite troupe ont traqué Malifor et l'ont réduit en miettes. Maintenant, il construit une alliance entre les humains, les nains, des mages morts et toute créature qu'il rencontre pour écraser les orcs.
 #. [message]: speaker=Elenia
 #: data/campaigns/Northern_Rebirth/scenarios/09a_Introductions.cfg:252
 msgid ""
@@ -6047,9 +6060,10 @@ msgid ""
 "now building an alliance of humans, dwarves, dead mages and whatever "
 "critters he can find to crush the orcs."
 msgstr ""
-"Après cela, Tallin et sa petite troupe ont traqué Malifor et l'ont réduit en "
-"miettes. Maintenant, il construit une alliance entre les humains, les nains, "
-"des mages morts et toute créature qu'il rencontre pour écraser les orcs."
+"Après cela, le seigneur Tallin et sa petite troupe ont traqué Malifor et "
+"l'ont réduit en miettes. Maintenant, il construit une alliance entre les "
+"humains, les nains, des mages morts et toute créature qu'il rencontre pour "
+"écraser les orcs."
 
 #. [message]: speaker=Eryssa
 #: data/campaigns/Northern_Rebirth/scenarios/09a_Introductions.cfg:257

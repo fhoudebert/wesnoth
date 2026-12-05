@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Under_the_Burning_Suns-1.16\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-10-21 02:43 UTC\n"
-"PO-Revision-Date: 2024-03-06 17:00+0100\n"
+"PO-Revision-Date: 2026-12-05 12:13+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 1.6.10\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #. [campaign]: id=Under_the_Burning_Suns
 #. [editor_group]: id=utbs
@@ -13741,10 +13741,12 @@ msgstr ""
 msgid "Feel the cold touch of death!"
 msgstr "Sentez le souffle glacial de la mort !"
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « bathe in your blood » → « feast upon your bodies ».
+# [revue 1.20] Proposition : Je vous massacrerai tous et me repaîtrai de vos corps !
 #. [message]: speaker=Tchoyob
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1168
 msgid "I will slaughter you all and feast upon your bodies!"
-msgstr "Je vous massacrerai tous et me baignerai dans votre sang !"
+msgstr "Je vous massacrerai tous et me repaîtrai de votre chair !"
 
 #. [message]: speaker=Nym
 #: data/campaigns/Under_the_Burning_Suns/scenarios/11_Battle_for_Zocthanol_Isle.cfg:1187
@@ -15686,10 +15688,11 @@ msgstr "un diable de poussière plus fort"
 msgid "a taller Dust Devil"
 msgstr "un diable de poussière plus grand"
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « stronger » → « bigger ».
 #. [advancement]: id=Dust3
 #: data/campaigns/Under_the_Burning_Suns/units/monsters/Dust_Devil.cfg:162
 msgid "a bigger Dust Devil"
-msgstr "un diable de poussière plus fort"
+msgstr "un diable de poussière plus grand"
 
 #. [unit_type]: id=Flesh Golem, race=monster
 #: data/campaigns/Under_the_Burning_Suns/units/monsters/Flesh_Golem.cfg:4
@@ -16914,6 +16917,8 @@ msgstr ""
 msgid "Spider Lich"
 msgstr "Araignée liche"
 
+# [revue 1.20] Préexistant : « wielding huge magical staves » traduit par « portant une grosse protection magique » ; espace final en trop.
+# [revue 1.20] Proposition : Personne ne sait vraiment comment sont créées les araignées liches, mais elles sont horribles à regarder. Avançant sur d'énormes pattes squelettiques et maniant d'immenses bâtons magiques, ces abominations sont des ennemis morts-vivants redoutables.
 #. [unit_type]: id=Spider Lich, race=undead
 #: data/campaigns/Under_the_Burning_Suns/units/undead/Spider_Lich.cfg:18
 msgid ""
@@ -16923,8 +16928,8 @@ msgid ""
 msgstr ""
 "Personne ne sait vraiment comment sont créées les araignées liches, mais "
 "elles sont horribles à regarder. Avançant sur d'énormes pattes squelettiques "
-"et portant une grosse protection magique, ces abominations sont des ennemis "
-"morts-vivants redoutables. "
+"et maniant d'immenses bâtons magiques, ces abominations sont des ennemis "
+"morts-vivants redoutables"
 
 #. [race]: id=quenoth
 #: data/campaigns/Under_the_Burning_Suns/units/units.cfg:5
@@ -17403,6 +17408,7 @@ msgstr "inspiration"
 msgid "female^inspire"
 msgstr "inspiration"
 
+# [corrigé 1.20] Chiffre faux : 25 %, pas 20 %.
 #. [leadership]: id=inspire
 #: data/campaigns/Under_the_Burning_Suns/utils/abilities.cfg:1404
 msgid ""
@@ -17411,7 +17417,7 @@ msgid ""
 "plus 25% for each level they are below the inspiring unit."
 msgstr ""
 "Cette unité inspire ses propres troupes adjacentes à mieux se battre. Elles "
-"occasionneront 20 % de dégâts supplémentaires plus 25 % par niveau qui les "
+"occasionneront 25 % de dégâts supplémentaires plus 25 % par niveau qui les "
 "sépare, vers le bas, du niveau de l'unité qui inspire."
 
 #. [leadership]: id=inspire

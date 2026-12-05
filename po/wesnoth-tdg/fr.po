@@ -54,9 +54,10 @@ msgstr "ennemis ⨉3, 100% XP"
 msgid "Hard"
 msgstr "Difficile"
 
+# [corrigé 1.20] Virgule manquante (cf. lignes voisines).
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:67
 msgid "4x enemies, 100% XP"
-msgstr "ennemis ⨉4 100% XP"
+msgstr "ennemis ⨉4, 100% XP"
 
 #: data/campaigns/The_Deceivers_Gambit/_main.cfg:67
 msgid "Deadly"
@@ -4140,12 +4141,11 @@ msgstr "Détruire le flambeau"
 msgid "Don’t be seen by a goblin or saurian during their turn"
 msgstr "Ne pas se faire voir par un gobelin ou un saurien pendant leur tour"
 
+# [corrigé 1.20] Ajout de « Then, » (objectif en deux temps).
 #. [objective]: condition=win
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:438
-#, fuzzy
-#| msgid "Defeat all enemies"
 msgid "Then, defeat all enemies"
-msgstr "Vaincre tous les ennemis"
+msgstr "Ensuite, vaincre tous les ennemis"
 
 #. [objective]: condition=lose
 #: data/campaigns/The_Deceivers_Gambit/scenarios/07_The_Great_River.cfg:442
@@ -4700,13 +4700,12 @@ msgstr "Vous y êtes presque ! Encore un tout petit effort… presque..."
 msgid "Rendezvous with your companion’s guides"
 msgstr "Rendez-vous avec les guides de votre compagnon"
 
+# [corrigé 1.20] Ajout de « Then, ».
 #. [objective]: condition=win
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:395
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:605
-#, fuzzy
-#| msgid "Defeat three of the seven saurian leaders"
 msgid "Then, defeat three of the seven saurian leaders"
-msgstr "Vaincre trois des sept chefs sauriens"
+msgstr "Ensuite, vaincre trois des sept chefs sauriens"
 
 #. [message]: speaker=Delfador
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:445
@@ -4784,14 +4783,15 @@ msgstr ""
 "travers le marais et on s’assurera que rien ne t’arrive, ni à toi ni à ton "
 "argent ! $companion_name a dit que tu cherches des lézards, c’est bien ça ?"
 
+# [corrigé 1.20] « $companion_name. » : le point peut être lu comme accès à un membre de la variable ; « $companion_name| » le protège. Coquilles « quand-même », « tord ».
 #. [message]: speaker=Barin
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:540
 msgid ""
 "...what, you didn’t think we was trying to rob something, did ye? Naw, I’m "
 "your guide. I’d never hurt a friend of $companion_name’s."
 msgstr ""
-"...quoi, tu ne croyais pas qu’on essayait de te dérober quand-même ? Nan, je "
-"suis ton guide. Je ne ferais jamais de tord à un ami de $companion_name."
+"...quoi, tu ne croyais pas qu’on essayait de te dérober quand même ? Nan, je "
+"suis ton guide. Je ne ferais jamais de tort à un ami de $companion_name|."
 
 #. [object]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/08_Ruins_of_Saurgrath.cfg:547
@@ -8200,18 +8200,9 @@ msgstr ""
 msgid "This is the second-to-last scenario."
 msgstr "C'est l'avant-dernier scénario."
 
+# [corrigé 1.20] Le macro {ESCAPE_TURNS} a été remplacé par la valeur 7 dans l'anglais.
 #. [message]
 #: data/campaigns/The_Deceivers_Gambit/scenarios/13_Revelry_Revisited.cfg:656
-#, fuzzy
-#| msgid ""
-#| "Units that escape to the east will be available to recall in the next "
-#| "scenario, but units that do not escape will be lost (either scattered or "
-#| "killed) — including units on your recall list! The eastern path will "
-#| "remain open until the end of turn {ESCAPE_TURNS}.\n"
-#| "\n"
-#| "You should evacuate enough veterans to have a strong recall list next "
-#| "scenario, but also defeat enough enemy leaders so that you’ll have gold "
-#| "for recalling."
 msgid ""
 "Units that escape to the east will be available to recall in the next "
 "scenario, but units that do not escape will be lost (either scattered or "
@@ -8225,8 +8216,7 @@ msgstr ""
 "Les unités qui s'échappent vers l'est pourront être rappelées lors du "
 "prochain scénario, mais celles qui ne s'échappent pas seront perdues "
 "(dispersées ou détruites), y compris celles figurant sur votre liste de "
-"rappel ! La voie orientale restera ouverte jusqu'à la fin du tour "
-"{ESCAPE_TURNS}.\n"
+"rappel ! La voie orientale restera ouverte jusqu'à la fin du tour 7.\n"
 "\n"
 "Vous devriez évacuer suffisamment de vétérans pour constituer une liste de "
 "rappel solide pour le prochain scénario, mais aussi vaincre suffisamment de "

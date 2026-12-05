@@ -2451,8 +2451,14 @@ msgid ""
 "that gold."
 msgstr "De même, le seul charbon capable de faire fondre cet or est aussi ici."
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : la réplique a changé (plus de question, « même s'il faut se battre »).
+# [revue 1.20] Proposition : Nous voilà donc ici pour récupérer à la fois l'or et le charbon. Ce sera assez simple, même s'il faut se battre pour ça.
 #. [message]: speaker=Rugnur
 #: data/campaigns/Sceptre_of_Fire/scenarios/4_Gathering_Materials.cfg:709
+#, fuzzy
+#| msgid ""
+#| "So we’re down here to, what, mine this gold and coal? That should be easy "
+#| "enough."
 msgid ""
 "So we’re down here to get both the gold and coal. Simple enough, even if we "
 "have to fight for it."
@@ -3952,6 +3958,7 @@ msgstr "Vous osez pénétrer dans <i>ma</i> tanière ?"
 msgid "And which of the great dragons are you?"
 msgstr "Et lequel des grands dragons êtes-vous ?"
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « rival » → « brother » (cohérent avec WoF).
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Sceptre_of_Fire/scenarios/8_The_Dragon.cfg:398
 msgid ""
@@ -3960,7 +3967,7 @@ msgid ""
 "defeat. Now get out of my volcano!"
 msgstr ""
 "Je suis Khrakrahs, le plus grand dragon de tous les temps ! Haldric a tué "
-"Shek'kahan, mon rival, mais il était plus faible que moi, et je ne suis pas "
+"Shek'kahan, mon frère, mais il était plus faible que moi, et je ne suis pas "
 "si facile à battre. Maintenant, sortez de mon volcan !"
 
 #. [message]: speaker=Rugnur

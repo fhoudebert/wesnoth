@@ -8492,14 +8492,15 @@ msgstr ""
 msgid "Aye."
 msgstr "Moi de même."
 
+# [corrigé 1.20] Sir Alric manquait ; HP → PV.
 #. [event]
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/23_Test_of_the_Clans.cfg:312
 msgid ""
 "If you reduce Lord Bayar, Sir Ruga, Sir Daryn, or Sir Alric to 0HP, you’ll "
 "receive a reward!"
 msgstr ""
-"Si vous réduisez les HP des Seigneurs Bayar, Ruga et Daryn à 0, vous "
-"recevrez une récompense !"
+"Si vous réduisez à 0 les PV du seigneur Bayar, de sire Ruga, de sire Daryn "
+"ou de sire Alric, vous recevrez une récompense !"
 
 #. [message]: speaker=Bayar
 #: data/campaigns/Heir_To_The_Throne_Classic/scenarios/23_Test_of_the_Clans.cfg:335

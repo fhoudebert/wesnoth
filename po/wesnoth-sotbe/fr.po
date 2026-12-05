@@ -94,10 +94,11 @@ msgstr "(Niveau expert, 18 scénarios.)"
 msgid "Campaign Design"
 msgstr "Conception de la campagne"
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : il s'agit désormais de la personne, pas de l'activité.
 #. [about]
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:41
 msgid "Current Campaign Maintainer"
-msgstr "Maintenance de la campagne"
+msgstr "Responsable actuel de la campagne"
 
 #. [about]
 #: data/campaigns/Son_Of_The_Black_Eye/_main.cfg:47

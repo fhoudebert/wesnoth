@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: Battle for Wesnoth-1.16\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-11-20 00:47 UTC\n"
-"PO-Revision-Date: 2026-03-18 18:56+0100\n"
+"PO-Revision-Date: 2026-12-05 11:49+0100\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: fr\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.4.2\n"
 
 #. [editor_group]: id=heir_2_the_throne
 #. [campaign]: id=Heir 2 The Throne
@@ -580,8 +580,8 @@ msgstr "<b>-OU-</b> (choisissez une récompense)"
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:105
 msgid "(expires after playing any other scenario)"
 msgid_plural "(expires after playing $seasons_remaining other scenarios)"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "(expire dès que vous jouez un autre scénario)"
+msgstr[1] "(expire après $seasons_remaining autres scénarios joués)"
 
 #. [lua]: wesnoth.wml_actions.display_scenario_preview
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:212
@@ -598,6 +598,7 @@ msgstr "Annuler"
 msgid "Welcome to the Great Continent"
 msgstr "Bienvenue sur le Grand Continent"
 
+
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:319
 msgid ""
@@ -605,24 +606,23 @@ msgid ""
 "combat, so explore at your leisure. To leave the overworld and preview or "
 "play a battle scenario, move Konrad to one of the marked hexes."
 msgstr ""
+"overworld_help^<b>Vous êtes sur la carte du monde.</b> Ici, pas de coût de "
+"déplacement ni de combat : explorez à votre guise. Pour quitter la carte et "
+"consulter l'aperçu d'un scénario de bataille ou le jouer, déplacez Konrad "
+"sur l'une des cases marquées."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:335
-#, fuzzy
-#| msgid ""
-#| "Tip: The season of the year changes every time you finish a battle. "
-#| "Winter battles will have longer nights and shorter days, often with more "
-#| "snow and ice. Summer battles are the opposite."
 msgid ""
 "overworld_help^After completing any scenario, the season of the year will "
 "change. Winter battles will have longer nights and shorter days, often with "
 "more snow and ice, while summer battles are the opposite. It’s currently "
 "autumn."
 msgstr ""
-"Astuce : La saison change à la fin de chaque bataille. Les batailles "
+"overworld_help^À la fin de chaque scénario, la saison change. Les batailles "
 "hivernales se caractérisent par des nuits plus longues et des jours plus "
-"courts, souvent avec davantage de neige et de glace. Pour les batailles "
-"estivales c'est l’inverse."
+"courts, souvent avec davantage de neige et de glace ; c'est l'inverse pour "
+"les batailles estivales. Nous sommes actuellement en automne."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:335
@@ -630,6 +630,9 @@ msgid ""
 "overworld_help^Each scenario provides unique rewards, as shown in its "
 "preview, and most will open new areas of the map to explore."
 msgstr ""
+"overworld_help^Chaque scénario offre des récompenses qui lui sont propres, "
+"indiquées dans son aperçu, et la plupart ouvrent de nouvelles zones de la "
+"carte à explorer."
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #: data/campaigns/Heir_To_The_Throne/lua/popups.lua:354
@@ -638,6 +641,10 @@ msgid ""
 "before the finale. And Delfador and his elementals will only be around to "
 "help during your first battle, so choose wisely!"
 msgstr ""
+"overworld_help^Konrad n'a le temps de livrer qu'un nombre limité de "
+"batailles avant l'affrontement final. Et Delfador et ses élémentaux ne "
+"seront là pour l'aider que lors de votre première bataille : choisissez "
+"bien !"
 
 #. [lua]: wesnoth.wml_actions.display_overworld_tutorial
 #. [lua]: wesnoth.wml_actions.display_lisar_tutorial
@@ -1147,14 +1154,15 @@ msgstr ""
 msgid "Seimus"
 msgstr "Seimus"
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « Take care of yourself » → « Farewell ».
 #. [message]: role=alduin_mage_leader
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:723
 msgid ""
 "Farewell, Delfador. We will liberate the Isle and finish what you and Konrad "
 "started!"
 msgstr ""
-"Prenez soin de vous, Delfador. Nous libérerons l’Île et achèverons ce que "
-"vous et Konrad avez commencé !"
+"Adieu, Delfador. Nous libérerons l’Île et achèverons ce que vous et Konrad "
+"avez commencé !"
 
 #. [message]: role=alduin_justcompleted_mage
 #: data/campaigns/Heir_To_The_Throne/overworld/00a_western_wesnoth.cfg:735
@@ -2903,14 +2911,15 @@ msgstr "Forteresse de Glamdrol"
 msgid "Glamdrol"
 msgstr "Glamdrol"
 
+# [corrigé 1.20] « soldiers » → « allies » ; « living » (exclut les élémentaux) manque en français. Texte de règle.
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:22
 msgid ""
 "Item for Konrad: <span color='#EFBF04'><b>whenever one of Konrad’s living "
 "allies dies,\n"
 "all others gain regeneration for one turn.</b></span>"
 msgstr ""
-"Objet pour Konrad : <span color='#EFBF04'><b>À chaque fois qu'un soldat de "
-"Konrad meurt,\n"
+"Objet pour Konrad : <span color='#EFBF04'><b>À chaque fois qu'un allié "
+"vivant de Konrad meurt,\n"
 "tous les autres bénéficient d'une régénération pendant un tour.</b></span>"
 
 #. [message]: speaker=Konrad
@@ -3000,6 +3009,7 @@ msgstr ""
 msgid "Horn of Glamdrol"
 msgstr "Corne de Glamdrol"
 
+# [corrigé 1.20] Même correction que ci-dessus.
 #. "allies" includes both the player side and allied sides. "living" excludes Delfador's elementals. When one ally dies, other allies gain the "regenerates" ability for one turn.
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:185
 msgid ""
@@ -3007,8 +3017,8 @@ msgid ""
 "Konrad’s living allies dies, all others gain regeneration for one turn."
 msgstr ""
 "Cette corne d'apparence banale est imprégnée d'une puissante magie orque. À "
-"chaque fois qu'un soldat de Konrad meurt, tous les autres bénéficient d'une "
-"régénération pendant un tour."
+"chaque fois qu'un allié vivant de Konrad meurt, tous les autres bénéficient "
+"d'une régénération pendant un tour."
 
 #. [message]: speaker=Konrad
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:192
@@ -4064,9 +4074,10 @@ msgstr ""
 "Konrad peut désormais recruter des cuirassiers, des nains indéfectibles, des "
 "gardes foudroyeurs et des berserkers !"
 
+# [corrigé 1.20] Titre masqué (tourbillon S90).
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1499
 msgid "???"
-msgstr ""
+msgstr "???"
 
 #: data/campaigns/Heir_To_The_Throne/overworld/00c_northlands.cfg:1500
 msgid ""
@@ -4319,14 +4330,15 @@ msgstr ""
 "Eh bien, je suppose que je dois finir par vous le dire… Konrad, je suis à la "
 "recherche du Sceptre de Feu."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : la question a été raccourcie.
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:190
 msgid ""
 "The Sceptre of Fire? The youngfolk at Blackwater Port always said that was "
 "just an old myth."
 msgstr ""
-"Vous dites être à la recherche du Sceptre de Feu ? Les jeunes du Port "
-"d’Aiguenoire ont toujours dit que ce n'était qu'une vieille légende !"
+"Le Sceptre de Feu ? Les jeunes du Port d’Aiguenoire ont toujours dit que ce "
+"n'était qu'une vieille légende."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION glad}
 #: data/campaigns/Heir_To_The_Throne/overworld/00d_sceptre_scenarios.cfg:200
@@ -6204,6 +6216,7 @@ msgstr ""
 "la Couronne assiègent Elensefar ! Asheviere a donc rompu le traité "
 "centenaire entre Wesnoth et la cité-état d'Elense."
 
+# [corrigé 1.20] Variante courte de la réplique suivante : même problème (« son armée » alors que l'anglais dit « coin »). Jamais signalée par gettext.
 #. [message]: speaker=Delfador
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:755
 msgid ""
@@ -6212,10 +6225,10 @@ msgid ""
 "reaches. If Elensefar should fall, we would lose a great ally in our quest "
 "against Asheviere."
 msgstr ""
-"Lord Maddock n'est peut-être pas l'allié le plus fiable, mais lui et son "
-"armée ont joué un rôle déterminant dans le maintien de la relative liberté "
-"des confins occidentaux. Si Elensefar venait à tomber, nous perdrions un "
-"allié précieux dans notre quête de victoire contre Asheviere."
+"Lord Maddock n'est peut-être pas l'allié le plus fiable, mais lui et son or "
+"ont joué un rôle déterminant dans le maintien de la relative liberté des "
+"confins occidentaux. Si Elensefar venait à tomber, nous perdrions un allié "
+"précieux dans notre lutte contre Asheviere."
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION mad}
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:759
@@ -6312,6 +6325,7 @@ msgstr ""
 "mes soupçons se sont confirmés : Asheviere assiège Elensefar, rompant le "
 "traité centenaire entre Wesnoth et la cité-état."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « army » → « coin » (c'est l'argent de Maddock qui compte), « for a victory » supprimé.
 #. [message]: speaker=Delfador
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:877
 msgid ""
@@ -6320,11 +6334,11 @@ msgid ""
 "reaches. If Elensefar should fall, we would lose a great ally in our quest "
 "against Asheviere. I must depart at once to aid in the defense!"
 msgstr ""
-"Lord Maddock n'est peut-être pas l'allié le plus fiable, mais lui et son "
-"armée ont joué un rôle déterminant dans le maintien de la relative liberté "
-"des confins occidentaux. Si Elensefar venait à tomber, nous perdrions un "
-"allié précieux dans notre quête de victoire contre Asheviere. Je dois partir "
-"immédiatement pour participer à sa défense !"
+"Lord Maddock n'est peut-être pas l'allié le plus fiable, mais lui et son or "
+"ont joué un rôle déterminant dans le maintien de la relative liberté des "
+"confins occidentaux. Si Elensefar venait à tomber, nous perdrions un allié "
+"précieux dans notre lutte contre Asheviere. Je dois partir immédiatement "
+"pour participer à sa défense !"
 
 #. [message]: speaker=Konrad {KONRAD_VARIATION concerned}
 #: data/campaigns/Heir_To_The_Throne/scenarios/00_The_Great_Continent.cfg:881
@@ -7261,6 +7275,7 @@ msgstr ""
 "aurait pu devenir un sage souverain. Malheureusement pour Garard, son fils "
 "était lui aussi ambitieux… et perfide."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « Proclaiming himself heir » → « Seizing the crown for himself ».
 #. [part]
 #: data/campaigns/Heir_To_The_Throne/scenarios/01_The_Elves_Besieged.cfg:55
 msgid ""
@@ -7269,7 +7284,7 @@ msgid ""
 "south towards Weldyn."
 msgstr ""
 "Au comble du triomphe de Garard, Eldred abattit le vieux roi de sang-froid. "
-"Se proclamant héritier, le jeune prince mena l'armée de son père vers le "
+"S’emparant de la couronne, le jeune prince mena l'armée de son père vers le "
 "sud, en direction de Weldyn."
 
 #. [part]
@@ -7962,8 +7977,8 @@ msgstr "15 morts ou moins : recruter des archers elfes"
 msgid "10 or fewer deaths: recruit Elvish Scouts"
 msgstr "10 morts ou moins : recruter des éclaireurs elfes"
 
-#. [objective]: condition=win, description=  
-#. [objective]: condition=win, description=<span strikethrough='true' color='#A9A9A9'>  
+#. [objective]: condition=win, description=
+#. [objective]: condition=win, description=<span strikethrough='true' color='#A9A9A9'>
 #. if 5 or fewer elves die, Konrad will learn to recruit Elvish Fighters
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:339
 #: data/campaigns/Heir_To_The_Throne/scenarios/02_Flight_of_the_Elves.cfg:346
@@ -9279,6 +9294,7 @@ msgstr ""
 "ont osé critiquer le trône, et maintenant ils sont à la fois expulsés et "
 "emprisonnés."
 
+# [corrigé 1.20] La coquille anglaise « Seiumus » a été recopiée dans le français.
 #. [message]: speaker=Elrian
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:238
 msgid ""
@@ -9286,7 +9302,7 @@ msgid ""
 "like Seimus, but my friends and I will fight with you!"
 msgstr ""
 "Vous devez nous aider à les sauver ! Beaucoup d'apprentis plus âgés ici "
-"pensent comme Seiumus, mais mes amis et moi nous nous battrons à vos côtés !"
+"pensent comme Seimus, mais mes amis et moi nous nous battrons à vos côtés !"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:242
@@ -9516,15 +9532,16 @@ msgstr ""
 #. [message]
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:509
 msgid "We need more gold! Send in the reserves."
-msgstr "Nous avons besoin de plus de revenus ! Puiser dans les réserves."
+msgstr "Il nous faut plus d'or ! Envoyez les réserves."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : la réplique a complètement changé (la variante féminine, elle, est à jour).
 #. [message]: speaker=unit
 #. the speaker is a level 1 "Shackled Mage", who's just received an AMLA
 #. Shackled Mages are very weak, but when this scenario ends he/she will transform into a regular Mage, keeping the AMLA (including the downside: +20% XP cost)
 #. this mechanic is a little silly, but not at all important to winning/losing this scenario, so we lampshade it with this line of dialogue
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:530
 msgid "I’m going to be so strong if I ever get out of these shackles..."
-msgstr "Je le ferais si je pouvais me libérer de ces chaînes..."
+msgstr "Je vais devenir vraiment fort si jamais je sors de ces chaînes…"
 
 #. [message]: speaker=unit
 #: data/campaigns/Heir_To_The_Throne/scenarios/06_The_Isle_of_Alduin.cfg:531
@@ -10926,11 +10943,12 @@ msgid ""
 "As for you, Delfador... you’re going to regret what you did to my brother."
 msgstr "Quant à toi, Delfador… tu vas regretter ce que tu as fait à mon frère."
 
+# [corrigé 1.20] Remplace « {ON_DIFFICULTY4 …} gold » (correctif #11465).
 #. [floating_text]
 #. $gold will be between 10 and 40.
 #: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:889
 msgid "$gold gold"
-msgstr ""
+msgstr "$gold pièces d’or"
 
 #. [message]: role=lisar_skiff
 #: data/campaigns/Heir_To_The_Throne/scenarios/10_Elensefar_Before.cfg:935
@@ -16166,12 +16184,13 @@ msgstr ""
 msgid "Ruarrrrr!!!"
 msgstr "Roarrrrr!!!"
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour. Réplique de Haldiel / Elrian / Seimus.
 #. [companion_message]
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:491
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:492
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:493
 msgid "By Haldric! There’s some sort of monster in the lake!"
-msgstr "Hah ! Attention, il y a une sorte de monstre dans le lac !"
+msgstr "Par Haldric ! Il y a une sorte de monstre dans le lac !"
 
 #. [companion_message]
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:494
@@ -16196,7 +16215,7 @@ msgstr "Par la lumière ! Un monstre abominable rôde dans les eaux !"
 #. [companion_message]
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:497
 msgid "Dere be some kind of monster in da lake!"
-msgstr "Hah ! Attention, il y a une sorte de monstre dans le lac !"
+msgstr "Y a gros monstre dans lac, là !"
 
 #. [companion_message]
 #: data/campaigns/Heir_To_The_Throne/scenarios/26_The_Dwarven_Doors.cfg:498
@@ -17623,6 +17642,7 @@ msgstr ""
 ". Vous avez entendu les mensonges qu'il profère, trompant ceux qui, "
 "autrement, s'opposeraient à lui"
 
+# [corrigé 1.20] $lisar_speech absent : les fragments traduits (« dead slaves at the Dwarven Doors »…) ne s'affichent jamais. La note po autorise à le remplacer, mais il faut alors traduire « . You have heard the lies… » ou garder la variable.
 #. [message]: speaker=Lisar {LISAR_VARIATION mad}
 #. several of the strings above are joined to create $lisar_speech.
 #. For example, this message might read something like "in his wake: dead slaves at the Dwarven Doors, zombified townsfolk at the peninsula... Today, we put a stop to it."
@@ -17632,8 +17652,9 @@ msgid ""
 "You know the blood and chaos that follow in his wake$lisar_speech|... Today, "
 "we put a stop to it. Is everyone in position?"
 msgstr ""
-"Vous connaissez le sang et le chaos qu’ils sèment sur leur passage… "
-"Aujourd’hui, nous y mettrons fin. Tout le monde est en place ?"
+"Vous connaissez le sang et le chaos qu’il sème sur son "
+"passage$lisar_speech|… Aujourd’hui, nous y mettrons fin. Tout le monde est "
+"en place ?"
 
 #. [message]: speaker=Warven
 #: data/campaigns/Heir_To_The_Throne/scenarios/30_The_Sceptre_of_Fire.cfg:784
@@ -21979,6 +22000,7 @@ msgstr ""
 "Vaincre 60 ennemis pour mettre en déroute les clans de chevaliers "
 "($clansmen_remaining restants)"
 
+# [corrigé 1.20] « next scenario » → « after this scenario ».
 #. [objective]: condition=win
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:357
 msgid ""
@@ -21986,7 +22008,7 @@ msgid ""
 "list after this scenario"
 msgstr ""
 "Vaincre un ou plusieurs chefs ennemis — les chefs vaincus rejoindront votre "
-"liste de rappel dans le prochain scénario"
+"liste de rappel à l'issue de ce scénario"
 
 #. [objective]: condition=win
 #: data/campaigns/Heir_To_The_Throne/scenarios/47_Test_of_the_Clans.cfg:365
@@ -23225,10 +23247,11 @@ msgstr "Désolée pour ça ! Oh, comment ai-je pu me retrouver mêlée à tout �
 msgid "For Alduin! For my friends, my apprentices, and my home! Now burn!"
 msgstr "Pour Alduin ! Pour mes amis, mes apprentis et ma patrie ! Brûlez !"
 
+# [corrigé 1.20] Réplique d'Elrian (apprenti) : copiée de celle de Seimus, « apprentices » → « family ».
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2274
 msgid "For Alduin! For my friends, my family, and my home! Now burn!"
-msgstr "Pour Alduin ! Pour mes amis, mes apprentis et ma patrie ! Brûlez !"
+msgstr "Pour Alduin ! Pour mes amis, ma famille et ma patrie ! Brûlez !"
 
 #. [event]
 #: data/campaigns/Heir_To_The_Throne/scenarios/50_The_Battle_for_Wesnoth.cfg:2275
@@ -25519,8 +25542,8 @@ msgid ""
 "Although, if you could someday find some other species of regenerating "
 "creature for me to take a sample of..."
 msgstr ""
-"Toutefois, si vous pouviez un jour trouver une autre créature capable de se "
-"régénérer afin que je puisse en prélever un échantillon..."
+"Toutefois, si vous pouviez un jour trouver une autre créature capable "
+"régénéreration afin que je puisse en prélever un échantillon..."
 
 #. [message]: speaker=Ulfdain
 #. "from below" implying that dwarves believe that they end up in some underworld after death
@@ -25822,6 +25845,7 @@ msgstr ""
 "proximité, soignant Konrad de 1 PV à chaque tour. Cette valeur double (2, 4, "
 "8, etc.) pour chaque autre objet magique que Konrad porte."
 
+# [corrigé 1.20] Nouvelle chaîne. Ne PAS écrire « 1 » en dur dans [0] : en français [0] sert aussi quand il a 0 autre objet.
 #. $magic_item_count controls gettext's plural selection. $regen will equal 2^$magic_item_count
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:546
 msgid ""
@@ -25832,27 +25856,29 @@ msgid_plural ""
 "himself $regen HP per turn. If poisoned, he will remove the poison instead "
 "of healing."
 msgstr[0] ""
+"Konrad possède actuellement $magic_item_count autre objet magique et se "
+"soigne de $regen PV par tour. S'il est empoisonné, il se débarrasse du "
+"poison au lieu de se soigner."
 msgstr[1] ""
+"Konrad possède actuellement $magic_item_count autres objets magiques et se "
+"soigne de $regen PV par tour. S'il est empoisonné, il se débarrasse du "
+"poison au lieu de se soigner."
 
+# [corrigé 1.20] Nom de capacité de l'Amulette de l'artificier (minuscule, comme les autres capacités).
 #. [regenerate]: id=amulet_regen
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:568
 msgid "artifice"
-msgstr ""
+msgstr "artifice"
 
+# [corrigé 1.20] Préfixe « Objet pour Konrad » et balises retirés de l'anglais ; ajout de « autre » (each other).
 #. [regenerate]: id=amulet_regen
 #: data/campaigns/Heir_To_The_Throne/utils/specials_and_abilities.cfg:569
-#, fuzzy
-#| msgid ""
-#| "Item for Konrad: <span color='#EFBF04'><b>Regenerate 1 HP each turn. This "
-#| "value doubles\n"
-#| "(2, 4, 8, etc) for each other magic item that Konrad wields.</b></span>"
 msgid ""
 "Regenerate 1 HP each turn. This value doubles (2, 4, 8, etc) for each other "
 "magic item that Konrad wields."
 msgstr ""
-"Objet pour Konrad : <span color='#EFBF04'><b>Régénère 1 PV par tour. La "
-"valeur est doublée\n"
-"(2, 4, 8, etc.) pour chaque objet magique dont Konrad est équipé.</b></span>"
+"Régénère 1 PV par tour. La valeur est doublée (2, 4, 8, etc.) pour chaque "
+"autre objet magique dont Konrad est équipé."
 
 #. [menu]: id=menu-main
 #: data/campaigns/Heir_To_The_Throne/utils/themes.cfg:34

@@ -2195,10 +2195,11 @@ msgstr " (indisponible pour les joueurs)"
 msgid "Start"
 msgstr "Début"
 
+# [corrigé 1.20] Espace final requis : la chaîne est suivie du numéro (« Scénario 3 »).
 #. [lua]: wc_ii_generate_scenario
 #: data/campaigns/World_Conquest/lua/map/main.lua:127
 msgid "Scenario "
-msgstr "Scénario"
+msgstr "Scénario "
 
 #. [lua]: wc_ii_generate_scenario
 #: data/campaigns/World_Conquest/lua/map/main.lua:129

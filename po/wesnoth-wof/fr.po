@@ -1728,24 +1728,22 @@ msgstr "Prétendant Karron"
 msgid "Spectators"
 msgstr "Spectateurs"
 
+# [corrigé 1.20] Règle changée : « plus de villages » (que l'adversaire), tour 24.
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:206
-#, fuzzy
-#| msgid "Hold all villages at the end of turn 18"
 msgid "Hold more villages at the end of turn 24"
-msgstr "Posséder tous les villages au terme du tour 18"
+msgstr "Posséder plus de villages au terme du tour 24"
 
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:211
 msgid "Defeat Karron"
 msgstr "Battre Karron"
 
+# [corrigé 1.20] Règle changée.
 #. [objective]: condition=lose
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:215
-#, fuzzy
-#| msgid "Not hold all villages at the end of turn 18"
 msgid "Fail to hold more villages at the end of turn 24"
-msgstr "Ne pas posséder tous les villages au terme du tour 18"
+msgstr "Ne pas posséder plus de villages au terme du tour 24"
 
 #. [objective]: condition=lose
 #: data/campaigns/Winds_of_Fate/scenarios/03_The_Contention.cfg:219
@@ -2520,10 +2518,9 @@ msgstr ""
 "Nemas, tu désobéis à un ordre formel ! Retourne sur-le-champ dans ton "
 "château !"
 
+# [corrigé 1.20] Le français était déjà au singulier.
 #. [message]: speaker=Poseira
 #: data/campaigns/Winds_of_Fate/scenarios/04_Journey.cfg:362
-#, fuzzy
-#| msgid "Release the Krakens!"
 msgid "Release the Kraken!"
 msgstr "Lâchez le kraken !"
 
@@ -4464,6 +4461,12 @@ msgstr ""
 "\n"
 "Nous devrions les écouter, sinon je crains—"
 
+# [revue 1.20] « Winds of Fate » → « Winds » (le titre n'est plus cité) ; « challenges » est un anglicisme.
+# [revue 1.20] Ancienne traduction : Assez de tes craintes !
+# [revue 1.20] Ancienne traduction : 
+# [revue 1.20] Ancienne traduction : Nous avons relevé tant de challenges.
+# [revue 1.20] Ancienne traduction : Vaincu tant d'ennemis.
+# [revue 1.20] Ancienne traduction : Mais tu ne vois pas que la force de notre volonté a fait plier les vents du destin.
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:169
 #, fuzzy
@@ -4483,10 +4486,9 @@ msgid ""
 msgstr ""
 "Assez de tes craintes !\n"
 "\n"
-"Nous avons relevé tant de challenges.\n"
+"Nous avons relevé tant de défis.\n"
 "Vaincu tant d'ennemis.\n"
-"Mais tu ne vois pas que la force de notre volonté a fait plier les vents du "
-"destin."
+"Mais tu ne vois pas que la force de notre volonté a fait plier les vents."
 
 #. [part]
 #: data/campaigns/Winds_of_Fate/scenarios/06x_Winds_of_Fate.cfg:178
@@ -5191,11 +5193,12 @@ msgstr ""
 "\n"
 "Noooon!"
 
+# [corrigé 1.20] Coquille « brilliant ».
 #. [event]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:622
 msgid "$unit.name finds a shiny sapphire. Do you want this unit to take it?"
 msgstr ""
-"$unit.name trouve un saphir brilliant. Voulez-vous le donner à cette unité ?"
+"$unit.name trouve un saphir brillant. Voulez-vous le donner à cette unité ?"
 
 #. [event]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:623
@@ -5207,12 +5210,13 @@ msgstr "Oui, qu'elle le prenne"
 msgid "Sapphire of Ice^Leave it"
 msgstr "Non, qu'elle le laisse"
 
+# [corrigé 1.20] Coquille « brilliant ».
 #. [event]
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:625
 msgid ""
 "$unit.name finds a shiny sapphire. But only a speaking unit can take it!"
 msgstr ""
-"$unit.name trouve un saphir brilliant. Mais seule une unité parlante peut le "
+"$unit.name trouve un saphir brillant. Mais seule une unité parlante peut le "
 "prendre !"
 
 #. [message]: speaker=Gorlack
@@ -5571,12 +5575,14 @@ msgstr ""
 "nommée « Nova ». Quoi qu’elle soit, peu m’importe ; si les elfes reviennent, "
 "elle saura s’en charger."
 
+# [revue 1.20] Réplique changée.
+# [revue 1.20] Ancienne traduction : Est-ce encore toi, Khrakrahs ?
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:575
 #, fuzzy
 #| msgid "Is that you again, Khrakrahs?"
 msgid "Come to test your luck again, Khrakrahs?"
-msgstr "Est-ce encore toi, Khrakrahs ?"
+msgstr "Tu viens encore tenter ta chance, Khrakrahs ?"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:579
@@ -5696,19 +5702,12 @@ msgstr ""
 "Gorlack, un vieil ennemi nous traque.\n"
 "Vous devez faire passer notre vol à travers cette montagne, coûte que coûte."
 
+# [corrigé 1.20] Saut de ligne supprimé dans l'anglais.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:634
-#, fuzzy
-#| msgid ""
-#| "I shall have passage through this mountain.\n"
-#| "\n"
-#| "You are advised to move aside."
 msgid ""
 "I shall have passage through this mountain. You are advised to move aside."
-msgstr ""
-"Je vais traverser cette montagne.\n"
-"\n"
-"Et je te conseille de dégager."
+msgstr "Je vais traverser cette montagne. Et je te conseille de dégager."
 
 #. [message]: speaker=Lich-Lord Selmar
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:640
@@ -5805,12 +5804,11 @@ msgstr "Adieu mon ami..."
 msgid "Resha..."
 msgstr "Resha..."
 
+# [corrigé 1.20] « Winds of Fate » → « Winds ».
 #. [message]: speaker=Resha
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:815
-#, fuzzy
-#| msgid "My wings catch the Winds of Fate..."
 msgid "My wings catch the Winds..."
-msgstr "Mes ailes sont prises dans les vents du destin..."
+msgstr "Mes ailes sont prises dans les vents..."
 
 # Après son sacrifice, 'ami' semble un peu simple.
 #. [part]
@@ -5925,12 +5923,11 @@ msgstr ""
 msgid "‘ BAK NEKST SPRING ’"
 msgstr "‘ RETOUR AU PRINTEMPS ’"
 
+# [corrigé 1.20] Onomatopée changée : rot → pépiement.
 #. [message]: type=Dragonfly Naiad
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:215
-#, fuzzy
-#| msgid "(<i>burp</i>)"
 msgid "(<i>chirp chirp</i>)"
-msgstr "(<i>burp</i>)"
+msgstr "(<i>cui-cui</i>)"
 
 #. [unit]: id=Khrakrahs, type=Fire Dragon
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:246
@@ -6014,12 +6011,11 @@ msgstr ""
 msgid "It is... an Ancestor..."
 msgstr "C'est... un ancêtre..."
 
+# [corrigé 1.20] Apostrophe typographique seulement.
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:363
-#, fuzzy
-#| msgid "Shek'kahan, do you not recognize Khrakrahs...?"
 msgid "Shek’kahan, do you not recognize Khrakrahs...?"
-msgstr "Shek'kahan, tu ne reconnais pas Khrakrahs ?"
+msgstr "Shek’kahan, tu ne reconnais pas Khrakrahs ?"
 
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:367
@@ -6046,38 +6042,31 @@ msgstr "! ! !"
 msgid "I will return."
 msgstr "Je reviendrai."
 
+# [corrigé 1.20] Ajout de « Brother ».
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:466
-#, fuzzy
-#| msgid "Show yourself!"
 msgid "Show yourself, Brother!"
-msgstr "Montre-toi !"
+msgstr "Montre-toi, mon frère !"
 
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:470
 msgid "Khrakrahs, he is here..."
 msgstr "Khrakrahs, il est ici..."
 
+# [corrigé 1.20] Apostrophe typographique seulement.
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:486
-#, fuzzy
-#| msgid "Behold, mighty Shek'kahan!"
 msgid "Behold, mighty Shek’kahan!"
-msgstr "Prends garde, puisssant Shek'kahan !"
+msgstr "Prends garde, puisssant Shek’kahan !"
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:492
 msgid "You are bold to present such an imposter!"
 msgstr "Tu es bien hardi de soutenir une telle imposture !"
 
+# [corrigé 1.20] Apostrophe typographique seulement.
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:496
-#, fuzzy
-#| msgid ""
-#| "Impossster?!\n"
-#| "\n"
-#| "I am elder of Green Swamp Clan and all my years Shek'kahan protected "
-#| "usss. I could never missstake sssome impossster for him!"
 msgid ""
 "Impossster?!\n"
 "\n"
@@ -6117,29 +6106,23 @@ msgid ""
 msgstr ""
 "Si tu crois les mensonges que tu professes... c'est que ton cœur le désire."
 
+# [corrigé 1.20] Balise <span> retirée de l'anglais.
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:528
-#, fuzzy
-#| msgid "<span color='cyan'>Zedrix, your Heart shall Reveal its Truth.</span>"
 msgid "Zedrix, your Heart shall Reveal its Truth."
-msgstr "<span color='cyan'>Zedrix, que ton cœur révèle la vérité.</span>"
+msgstr "Zedrix, que ton cœur révèle la vérité."
 
 # « Habitants » au lieu de « sujets »
+# [corrigé 1.20] « Shek’kahan » → « your brother ».
 #. [message]: speaker=Zedrix
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:539
-#, fuzzy
-#| msgid ""
-#| "Khrakrahs... Shek’kahan is dead. He fell protecting his domain and humble "
-#| "sssubjectsss...\n"
-#| "\n"
-#| "... of which I am all that is left."
 msgid ""
 "Khrakrahs... your brother is dead. He fell protecting his domain and humble "
 "sssubjectsss...\n"
 "\n"
 "... of which I am all that is left."
 msgstr ""
-"Khrakrahs... Shek’kahan est mort. Il est tombé en protégeant son domaine et "
+"Khrakrahs... ton frère est mort. Il est tombé en protégeant son domaine et "
 "ses habitants...\n"
 "\n"
 "... dont je suis le seul survivant."
@@ -6170,13 +6153,9 @@ msgstr ""
 msgid "I go."
 msgstr "Je pars."
 
+# [corrigé 1.20] Apostrophe typographique seulement.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:570
-#, fuzzy
-#| msgid ""
-#| "Ancestor, you spoke that Shek'kahan grew weak...\n"
-#| "\n"
-#| "Yet to his last breath, he was fearless."
 msgid ""
 "Ancestor, you spoke that Shek’kahan grew weak...\n"
 "\n"
@@ -6186,12 +6165,11 @@ msgstr ""
 "\n"
 "Mais il est resté intrépide jusqu'à son dernier souffle."
 
+# [corrigé 1.20] Apostrophe typographique seulement.
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:578
-#, fuzzy
-#| msgid "Yes, Shek'kahan was fearless."
 msgid "Yes, Shek’kahan was fearless."
-msgstr "Oui, Shek'kahan était intrépide."
+msgstr "Oui, Shek’kahan était intrépide."
 
 #. [message]: speaker=Khrakrahs
 #: data/campaigns/Winds_of_Fate/scenarios/09_Ancestor.cfg:584
@@ -6407,10 +6385,9 @@ msgstr ""
 msgid "You shunned Resha’s fears too."
 msgstr "Tu bloquas aussi les peurs de Resha."
 
+# [corrigé 1.20] Genre changé (his → her) ; le français « sa peur » convient tel quel.
 #. [message]: speaker=Gorlack
 #: data/campaigns/Winds_of_Fate/scenarios/10_Fire_Meets_Steel.cfg:405
-#, fuzzy
-#| msgid "Breathing in his fears could chill my heart to cowardice."
 msgid "Breathing in her fears could chill my heart to cowardice."
 msgstr "Sentir sa peur aurait poussé mon cœur à la lâcheté."
 
@@ -6728,10 +6705,9 @@ msgstr "L'arrivée d'un vol est signalée. C'est à nouveau le vol Karron."
 msgid "Flight Karron"
 msgstr "Vol Karron"
 
+# [corrigé 1.20] Genre changé ; « l'entourant » convient tel quel.
 #. [objective]: condition=win
 #: data/campaigns/Winds_of_Fate/scenarios/11_Crosswind.cfg:175
-#, fuzzy
-#| msgid "Capture Karron by surrounding him on all six sides"
 msgid "Capture Karron by surrounding her on all six sides"
 msgstr "Capturer Karron en l'entourant des six côtés"
 
@@ -7851,12 +7827,11 @@ msgstr ""
 msgid "fangs"
 msgstr "crocs"
 
+# [corrigé 1.20] « fire breath » → « breath ».
 #. [attack]: type=fire
 #: data/campaigns/Winds_of_Fate/units/Wyrm.cfg:86
-#, fuzzy
-#| msgid "fire breath"
 msgid "breath"
-msgstr "souffle ardent"
+msgstr "souffle"
 
 #. [dummy]: id=blast
 #: data/campaigns/Winds_of_Fate/utils/abilities.cfg:6
@@ -7892,26 +7867,29 @@ msgstr "Arinexisss... Ta dernière heure vient bien trop tôt !"
 msgid "My dragon, I have failed you..."
 msgstr "Mon dragon, je n'ai pas été à la hauteur..."
 
+# [revue 1.20] « Intendant » précisé par le type de drake.
+# [revue 1.20] Ancienne traduction : Intendant
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:80
 #, fuzzy
 #| msgid "Intendant"
 msgid "fighter intendant"
-msgstr "Intendant"
+msgstr "intendant combattant"
 
+# [revue 1.20] « Intendant » précisé par le type de drake.
+# [revue 1.20] Ancienne traduction : Intendant
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:108
 #, fuzzy
 #| msgid "Intendant"
 msgid "clasher intendant"
-msgstr "Intendant"
+msgstr "intendant cogneur"
 
+# [corrigé 1.20] Macro {AMOUNT} remplacée par la variable $amount.
 #. [floating_text]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:209
-#, fuzzy
-#| msgid "+{AMOUNT} experience"
 msgid "+$amount experience"
-msgstr "+{AMOUNT} d'expérience"
+msgstr "+$amount d'expérience"
 
 #. [object]
 #: data/campaigns/Winds_of_Fate/utils/macros.cfg:217

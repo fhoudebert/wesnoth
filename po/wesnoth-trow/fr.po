@@ -79,10 +79,11 @@ msgstr ""
 "Wesnoth. Le seigneur-liche Jevyan l'attend pour l'affronter...\n"
 "\n"
 
+# [corrigé 1.20] Nombre de scénarios : 20, pas 24.
 #. [campaign]: id=The_Rise_of_Wesnoth
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:26
 msgid "(Hard level, 20 scenarios.)"
-msgstr "(Niveau difficile, 24 scénarios.)"
+msgstr "(Niveau difficile, 20 scénarios.)"
 
 #. [about]
 #: data/campaigns/The_Rise_Of_Wesnoth/_main.cfg:29
@@ -7465,14 +7466,15 @@ msgstr ""
 "Les alliés adjacents à cette unité ne sont pas affectés par les zones de "
 "contrôle ennemies."
 
+# [corrigé 1.20] Texte de règle : seuls les alliés adjacents ignorent les zones de contrôle ennemies.
 #. [skirmisher]: id=distract
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-abilities.cfg:8
 msgid ""
 "This unit is capable of distracting opponents, allowing adjacent allies to "
 "ignore enemy Zones of Control."
 msgstr ""
-"Cette unité est capable de distraire ses adversaires, permettant aux unités "
-"amies de traverser leurs zones de contrôle sans être bloquées."
+"Cette unité est capable de distraire ses adversaires, permettant aux alliés "
+"adjacents d'ignorer les zones de contrôle ennemies."
 
 #. [message]: speaker=unit
 #: data/campaigns/The_Rise_Of_Wesnoth/utils/trow-deaths.cfg:12

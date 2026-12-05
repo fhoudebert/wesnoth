@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: The_South_Guard-1.12\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-10-21 02:43 UTC\n"
-"PO-Revision-Date: 2026-06-12 09:47+0100\n"
+"PO-Revision-Date: 2026-12-05 12:09+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Poedit 1.6.10\n"
+"X-Generator: Poedit 3.4.2\n"
 "X-Poedit-Bookmarks: 240,-1,-1,-1,-1,-1,-1,-1,-1,-1\n"
 
 #. [campaign]: id=The_South_Guard
@@ -4268,10 +4268,11 @@ msgstr ""
 msgid "The rookie’s all grown up. I’m with you."
 msgstr "Le jeune bleu a fait son chemin. Je suis avec toi."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « Sir » → « Master ».
 #. [companion_message]
 #: data/campaigns/The_South_Guard/scenarios/04_Choice_in_the_Fog.cfg:962
 msgid "On your order, Master Deoran."
-msgstr "À vos ordres, seigneur Deoran."
+msgstr "À vos ordres, maître Deoran."
 
 #. [companion_message]
 #: data/campaigns/The_South_Guard/scenarios/04_Choice_in_the_Fog.cfg:963
@@ -7226,12 +7227,12 @@ msgid "Believe what you will, human. We shall see if you survive the night."
 msgstr ""
 "Croyez ce que vous voulez, humain. Nous verrons si vous survivez à la nuit."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : la contre-attaque n'est plus annoncée.
 #. [message]: speaker=Deoran
 #: data/campaigns/The_South_Guard/scenarios/06b_The_Tides_of_War.cfg:610
 msgid "Dawn breaks over the horizon! We’ve weathered the nighttime attack!"
 msgstr ""
-"L'aube pointe à l'horizon ! Nous avons survécu à la nuit et nous pouvons "
-"lancer la contre-attaque sur les morts-vivants !"
+"L'aube pointe à l'horizon ! Nous avons survécu à l'attaque de la nuit !"
 
 #. [message]: speaker=Deoran
 #: data/campaigns/The_South_Guard/scenarios/06b_The_Tides_of_War.cfg:692
@@ -7423,6 +7424,8 @@ msgstr ""
 "un succulent festin à mes goules, et quand elles en auront fini, vos os "
 "seront à mon service pour l'éternité immortelle !"
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « destroy all who live » → « take revenge on all your race ».
+# [revue 1.20] Proposition : Fous ! Imbéciles ! Vous autres, humains, n'êtes qu'une plaie inutile sur ce pauvre monde ! Je dois tous vous anéantir, je dois me venger de toute votre race… Je dois...
 #. [message]: speaker=Mebrin
 #: data/campaigns/The_South_Guard/scenarios/06b_The_Tides_of_War.cfg:991
 msgid ""
@@ -7431,8 +7434,8 @@ msgid ""
 "must..."
 msgstr ""
 "Fous ! Imbéciles ! Vous autres, humains, n'êtes qu'une plaie inutile sur ce "
-"pauvre monde ! Je dois tous vous anéantir, je dois détruire tout ce qui vit… "
-"Je dois..."
+"pauvre monde ! Je dois tous vous anéantir, je dois me venger de toute votre "
+"race… Je dois..."
 
 #. [message]: speaker=Mebrin
 #: data/campaigns/The_South_Guard/scenarios/06b_The_Tides_of_War.cfg:999
@@ -7987,10 +7990,12 @@ msgstr ""
 msgid "glaive"
 msgstr "vouge"
 
+# [revue 1.20] Dé-fuzzé sans mise à jour : « Infantry Commander » → « Master Infantryman » (nom d'unité propre à TSG).
+# [revue 1.20] Proposition : Maître fantassin
 #. [unit_type]: id=Master Infantryman, race=human
 #: data/campaigns/The_South_Guard/units/Gerrick3_Master_Infantryman.cfg:4
 msgid "Master Infantryman"
-msgstr "Commandant d'infanterie"
+msgstr "Fantassin chevronné"
 
 #. [unit_type]: id=Cage, race=mechanical
 #: data/campaigns/The_South_Guard/units/MECH_Cage.cfg:5
@@ -8358,14 +8363,15 @@ msgstr ""
 "distance)</i>, mais comme le $second_unit.language_name ne possède pas "
 "d’arme à distance, il n’a pas pu riposter."
 
+# [corrigé 1.20] Dé-fuzzé sans mise à jour : « arcs et lances », « presque ».
 #. [message]: speaker=unit
 #: data/campaigns/The_South_Guard/utils/sg_help.cfg:191
 msgid ""
 "Our bows and spears are nearly useless against these skeletons! They have "
 "nothing for our shafts to pierce but air!"
 msgstr ""
-"Nos armes sont inutiles contre ces squelettes ! Nos lances ne transpercent "
-"que de l'air !"
+"Nos arcs et nos lances sont presque inutiles contre ces squelettes ! Nos "
+"traits ne transpercent que de l'air !"
 
 #. [message]
 #: data/campaigns/The_South_Guard/utils/sg_help.cfg:195

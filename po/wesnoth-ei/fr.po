@@ -175,10 +175,11 @@ msgstr "Scénario 3 : clémence"
 msgid "Defeat both the bandit and elven leaders in <i>Elven Interlude</i>."
 msgstr "Battre les chefs main et elfe dans la mission «Un Interlude»."
 
+# [corrigé 1.20] Numéro de scénario : 4a, pas 4.
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:39
 msgid "Scenario 4a: Scorched Earth"
-msgstr "Scénario 4 : terre brûlée"
+msgstr "Scénario 4a : terre brûlée"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:41
@@ -206,10 +207,11 @@ msgstr "Scénario 4c : protecteur des gens du pays"
 msgid "Complete <i>Northern Outpost</i> without any peasants dying."
 msgstr "Terminer la mission «L'Avant-poste septentrional» sans paysan mort."
 
+# [corrigé 1.20] Numéro de scénario : 5, pas 1 ; « héros » prend un s.
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:45
 msgid "Scenario 5: Folk Hero"
-msgstr "Scénario 1 : héro populaire"
+msgstr "Scénario 5 : héros populaire"
 
 #. [achievement_group]
 #: data/campaigns/Eastern_Invasion/achievements.cfg:47
@@ -643,10 +645,11 @@ msgstr ""
 "Survivre jusqu'à la fin des tours, puis déplacer n'importe quelle unité en "
 "10,15"
 
+# [corrigé 1.20] Coordonnées (10,5) au lieu de (10,15).
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:306
 msgid "Move any unit to the trapdoor just outside your keep (10,15)"
-msgstr "Déplacer une unité sur la trappe au pied de votre donjon (10,5)"
+msgstr "Déplacer une unité sur la trappe au pied de votre donjon (10,15)"
 
 #. [objective]: condition=lose
 #: data/campaigns/Eastern_Invasion/scenarios/01_Eastern_Invasion.cfg:316
@@ -1932,11 +1935,8 @@ msgstr ""
 "je serais heureux d'inoculer tous vos hommes et de vous indiquer la "
 "direction de la forteresse des morts-vivants."
 
+# [corrigé 1.20] msgid passé au pluriel ($herbs_needed). Terme « brin » retenu (6 occurrences contre 2 pour « branche »).
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:515
-#, fuzzy
-#| msgid ""
-#| "To travel east, collect 1 alswdan herb and pay Hahid al-Ali $gold_cost "
-#| "gold. <i>(challenging)</i>"
 msgid ""
 "To travel east, collect one more alswdan herb and pay Hahid al-Ali "
 "$gold_cost gold. <i>(challenging)</i>"
@@ -1944,11 +1944,11 @@ msgid_plural ""
 "To travel east, collect $herbs_needed alswdan herbs and pay Hahid al-Ali "
 "$gold_cost gold. <i>(challenging)</i>"
 msgstr[0] ""
-"Pour avancer en direction de l'est, collecter 1 branche d'alswdan et payer "
-"Hahid al-Ali $gold_cost pièces d'or. <i>(difficile)</i>"
+"Pour avancer en direction de l'est, collecter encore un brin d'alswdan et "
+"payer Hahid al-Ali $gold_cost pièces d'or. <i>(difficile)</i>"
 msgstr[1] ""
-"Pour avancer en direction de l'est, collecter 1 branche d'alswdan et payer "
-"Hahid al-Ali $gold_cost pièces d'or. <i>(difficile)</i>"
+"Pour avancer en direction de l'est, collecter $herbs_needed brins d'alswdan "
+"et payer Hahid al-Ali $gold_cost pièces d'or. <i>(difficile)</i>"
 
 #. [objective]: condition=win
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:544
@@ -2042,12 +2042,13 @@ msgstr ""
 "Mon maître a péri ! Cela fait trop d'années que nous n'avons pas revu notre "
 "patrie ; nous y retournerons pour pleurer sa disparition."
 
+# [corrigé 1.20] Variable erronée : $gold_extra n'existe pas dans ce message, le montant s'afficherait vide.
 #. [option]
 #: data/campaigns/Eastern_Invasion/scenarios/04b_Ill_Humors.cfg:741
 msgid ""
 "Give Hahid $gold_cost gold; assault the undead fortress. <i>(challenging)</i>"
 msgstr ""
-"Donner $gold_extra pièces d'or à Hahid et attaquer la forteresse de morts-"
+"Donner $gold_cost pièces d'or à Hahid et attaquer la forteresse de morts-"
 "vivants. <i>(difficile)</i>"
 
 #. [option]
@@ -5421,6 +5422,7 @@ msgstr "Amener Grug à côté d'un ogre ennemi."
 msgid "It is winter, daytime is shorter"
 msgstr "C'est l'hiver, les jours sont plus courts"
 
+# [corrigé 1.20] « 10 tours » au lieu de 6 ; « cold » resté en anglais ; accord « souffre ».
 #. [note]
 #. The amount is likely between 1 and 10 per turn.
 #. With the current balancing it’s the same for every difficulty, starting at 1/turn and rising by 1 every 6 turns.
@@ -5429,8 +5431,8 @@ msgid ""
 "Living units take $|frostbite_amount cold damage every turn. Damage "
 "increases every 6 turns."
 msgstr ""
-"Les unités vivantes souffre des dégats au froid de $|frostbite_amount cold "
-"par tour. Les dégats augmentent tous les 10 tours."
+"Les unités vivantes subissent $|frostbite_amount points de dégâts de froid à "
+"chaque tour. Les dégâts augmentent tous les 6 tours."
 
 #. [message]: speaker=Owaec
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:479
@@ -5972,11 +5974,12 @@ msgstr ""
 msgid "Hot lizard have $gold gold. Lizard mean. Me take gold."
 msgstr "Lézard brûlant a $gold pièces d’or. Lézard méchant. Moi prendre l’or."
 
+# [corrigé 1.20] La traduction correspond à une autre phrase (nains, 10 pièces) ; $gold est perdu.
 #. [event]
 #. circa 15 gold pieces
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1507
 msgid "The zombie finds $gold gold pieces in the drake camp."
-msgstr "Les nains ont une bourse de 10 pièces d'or !"
+msgstr "Le zombie trouve $gold pièces d'or dans le campement des drakes."
 
 #. [message]: type=Yeti
 #: data/campaigns/Eastern_Invasion/scenarios/09_Castle_in_the_Ice.cfg:1528
@@ -6092,12 +6095,13 @@ msgstr "Récupérer l'amulette"
 msgid "Survive the orcish assault"
 msgstr "Survivre à l'assaut des orcs"
 
+# [corrigé 1.20] Dé-fuzzé le 15/03/2026 sans mise à jour : l'anglais a ajouté « and end your turn » (consigne de jeu).
 #. [note]
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:734
 msgid "To enter the castle, move Dacyn into the gated area and end your turn."
 msgstr ""
 "Pour entrer dans le château, déplacez Dacyn dans la zone fermée par la "
-"grille."
+"grille et terminez votre tour."
 
 #. [note]
 #: data/campaigns/Eastern_Invasion/scenarios/10_Dark_Sanctuary.cfg:740
@@ -14239,6 +14243,7 @@ msgstr ""
 "déplacements pour ce tour.</i></span>\n"
 "<b></b>"
 
+# [corrigé 1.20] La 1re ligne traduit un autre message (élixirs) : l'avertissement « ne peut pas être déposé » manque.
 #: data/campaigns/Eastern_Invasion/utils/items.cfg:133
 msgid ""
 "<span size='small'><i>This item <b>CANNOT</b> be dropped, and <b>CANNOT</b> "
@@ -14247,8 +14252,8 @@ msgid ""
 "i></span>\n"
 "<b></b>"
 msgstr ""
-"<span size='small'><i>  (Les pouvoirs des élixirs ne durent qu'un "
-"scénario.)</i></span>\n"
+"<span size='small'><i>Cet objet <b>NE PEUT PAS</b> être déposé, et <b>NE "
+"PEUT PAS</b> être réutilisé si son porteur meurt.</i></span>\n"
 "<span size='small'><i>  Vous n'aurez plus ni mouvement ni attaque pour le "
 "tour après la prise d'un objet.</i></span>\n"
 "<b></b>"
