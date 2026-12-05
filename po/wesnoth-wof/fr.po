@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Winds_of_Fate-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-04 15:48+0100\n"
+"PO-Revision-Date: 2026-12-05 14:30+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -847,7 +847,7 @@ msgid ""
 "I am curious as to why."
 msgstr ""
 "Aspirant Gorlack, pour la première fois votre plan est plus audacieux que "
-"celui de l'apirant Karron.\n"
+"celui de l'aspirant Karron.\n"
 "\n"
 "Je suis curieux de comprendre pourquoi."
 
@@ -859,7 +859,7 @@ msgid ""
 "reaching far lands beyond the sea."
 msgstr ""
 "Je pourrai ainsi capturer intact le chef des proies.\n"
-"Sous le souffle de nos flammes, il pourrait divulger les secrets qui "
+"Sous le souffle de nos flammes, il pourrait divulguer les secrets qui "
 "permettent d'atteindre les terres au-delà des eaux."
 
 #. [part]
@@ -886,7 +886,7 @@ msgid ""
 msgstr ""
 "Sans ailes.\n"
 "Sans nageoires.\n"
-"Ces intrus sont comdamnés à se traîner au sol.\n"
+"Ces intrus sont condamnés à se traîner au sol.\n"
 "Ils ne peuvent venir que d'une terre éloignée.."
 
 #. [part]
@@ -3753,7 +3753,6 @@ msgstr ""
 
 #. [message]: speaker=Karron
 #: data/campaigns/Winds_of_Fate/scenarios/05x_Early_Arrival.cfg:288
-#, fuzzy
 msgid ""
 "Your dreams of glorious feats, spoken in such detail.\n"
 "Such certainty.\n"
@@ -3777,7 +3776,7 @@ msgstr ""
 "Je devais devenir ta première intendante,\n"
 "pour participer pleinement à tes aventures à venir.\n"
 "\n"
-"Plus rigoureuse que tes autres alliés je me suis entraîné.\n"
+"Plus rigoureuse que tes autres alliés je me suis entraînée.\n"
 "Dans les épreuves, plus féroce que les autres, je me suis battue.\n"
 "J’avais déjà atteint le rang de guerrière, alors que vous n'étiez encore "
 "tous deux que de simples novices…\n"
@@ -4463,7 +4462,7 @@ msgstr ""
 
 # [revue 1.20] « Winds of Fate » → « Winds » (le titre n'est plus cité) ; « challenges » est un anglicisme.
 # [revue 1.20] Ancienne traduction : Assez de tes craintes !
-# [revue 1.20] Ancienne traduction : 
+# [revue 1.20] Ancienne traduction :
 # [revue 1.20] Ancienne traduction : Nous avons relevé tant de challenges.
 # [revue 1.20] Ancienne traduction : Vaincu tant d'ennemis.
 # [revue 1.20] Ancienne traduction : Mais tu ne vois pas que la force de notre volonté a fait plier les vents du destin.
@@ -4783,7 +4782,6 @@ msgstr ""
 
 #. [message]: speaker=Salennea
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:336
-#, fuzzy
 msgid ""
 "Ah, “Salennea the Just”. I shall weave this into the long twine of my "
 "existing titles...\n"
@@ -4791,12 +4789,11 @@ msgid ""
 "“Wise Lady Salennea, the Just, Wielder of the Sapphire of Ice, the Embracer "
 "of Woses, the Merciful to Orcs, Keeper of Ca—"
 msgstr ""
-"Ah, “Salennea la Juste“. Je vais l'intégrer à la longue trame de mes "
+"Ah, « Salennea la Juste ». Je vais l'intégrer à la longue trame de mes "
 "titres…\n"
 "\n"
-"Sage Dame Salennea, la Juste, Porteuse du Saphir de Glace, Celle qui "
-"embrasse les Malheurs, La Miséricordieuse envers les Orques, Gardienne de "
-"Ca… "
+"« Sage Dame Salennea, la Juste, Porteuse du Saphir de Glace, Celle qui "
+"étreint les Woses, la Miséricordieuse envers les orcs, Gardienne de Ca—"
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:342
@@ -4812,9 +4809,8 @@ msgstr ""
 
 #. [message]: speaker=Arinexis
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:348
-#, fuzzy
 msgid "Salennea, pray allow usss entry."
-msgstr "Salennea, priez pour que nous puissssions entrer."
+msgstr "Salennea, je vous en prie, laissez-nousss entrer."
 
 #. [message]: speaker=Vonel
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:354
@@ -5526,7 +5522,6 @@ msgstr ""
 #. "Still, our woodcutters cannot harvest any more mushroom fodder out of the forest without elves chipping away at them and the lodestone mines are nearly to the end of their (ore) veins.
 #. "Maybe I should trade this cave to that strange "lich" creature after all. Whatever it be I do not care; if the elves ever come back then they can deal with it."
 #: data/campaigns/Winds_of_Fate/scenarios/08_Overlook.cfg:525
-#, fuzzy
 msgid ""
 "Lodestane Mines of Gyldanwolf Clan\n"
 "\n"
@@ -5556,7 +5551,7 @@ msgstr ""
 "Année de Wirk 368, 7ᵉ mois\n"
 "\n"
 "Les elfes sont encore revenus dans la champignonnière, à lancer leurs "
-"menaces à la noix contre les filles, dans leur fichue langue maniérée. Ils "
+"menaces à la noix contre les gars, dans leur fichue langue maniérée. Ils "
 "disent qu’ils attaqueront si on coupe encore du bois pour nourrir les "
 "champignons, même si c’est rien que du pin !\n"
 "\n"
@@ -7708,9 +7703,8 @@ msgstr ""
 
 #. [attack]: type=blade
 #: data/campaigns/Winds_of_Fate/units/Outrigger.cfg:54
-#, fuzzy
 msgid "boarders"
-msgstr "résidents"
+msgstr "abordage"
 
 # wikipedia: "The onager, also known as hemione". Hein ?
 #. [attack]: type=fire
