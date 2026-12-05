@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: Winds_of_Fate-1.18\n"
 "Report-Msgid-Bugs-To: https://bugs.wesnoth.org/\n"
 "POT-Creation-Date: 2026-08-03 03:45 UTC\n"
-"PO-Revision-Date: 2026-12-05 14:30+0100\n"
+"PO-Revision-Date: 2026-12-05 14:38+0100\n"
 "Last-Translator: demario\n"
 "Language-Team: French <wesnothfr@lists.tuxfamily.org>\n"
 "Language: fr\n"
@@ -4969,7 +4969,6 @@ msgstr ""
 
 #. [message]: speaker=narrator
 #: data/campaigns/Winds_of_Fate/scenarios/07_Harvest.cfg:465
-#, fuzzy
 msgid ""
 "28th day of Greenleaf\n"
 "\n"
@@ -4983,7 +4982,7 @@ msgid ""
 msgstr ""
 "28e jour de Feuilleverte\n"
 "\n"
-"…maintenant que j’ai trouvé un puissant allié en la personne de Lord Vanar "
+"…maintenant que j’ai trouvé un puissant allié en la personne de Lord Zhangor "
 "de l’autre côté, le règne de Dame Dionli touche à sa fin. Il ne me reste "
 "plus qu’à accomplir un petit rituel pour lui, dont il me révélera les "
 "détails une fois les éléments nécessaires réunis. Je les note ici afin de ne "
@@ -5566,9 +5565,9 @@ msgstr ""
 "Mais nos bûcherons peuvent plus prélever de bois pour les champignons sans "
 "harcèlement, et les filons de pierre-d’appel arrivent presque à leur fin.\n"
 "\n"
-"Peut-être devrais-je finalement céder cette caverne à cette étrange créature "
-"nommée « Nova ». Quoi qu’elle soit, peu m’importe ; si les elfes reviennent, "
-"elle saura s’en charger."
+"Peut-être devrais-je finalement céder cette caverne à cette étrange "
+"créature, une « liche ». Quoi qu’elle soit, peu m’importe ; si les elfes "
+"reviennent, elle saura s’en charger."
 
 # [revue 1.20] Réplique changée.
 # [revue 1.20] Ancienne traduction : Est-ce encore toi, Khrakrahs ?
